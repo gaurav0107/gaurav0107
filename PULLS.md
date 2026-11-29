@@ -1,15 +1,17 @@
 # Pull requests
 
-_last synced · 2026-11-28_ · [← back to profile](README.md)
+_last synced · 2026-11-29_ · [← back to profile](README.md)
 
-**201** merged · **86** open
+**202** merged · **87** open
 
 ## By month opened
 
-### November 2026 · 71 opened · 36 merged
+### November 2026 · 73 opened · 37 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [cheaper-inference/OmniRoute#21525](https://github.com/cheaper-inference/OmniRoute/pull/21525) | fix(resilience): say the queue-budget 503 is local and how to clear it | 2026-11-28 | open |
+| [rtk-ai/rtk#5331](https://github.com/rtk-ai/rtk/pull/5331) | fix(git): print git show's bytes for a ref, tag or tree that is not a commit | 2026-11-28 | open |
 | [anomalyco/opencode#66913](https://github.com/anomalyco/opencode/pull/66913) | fix(core): bound the wait for a background compaction summary | 2026-11-28 | open |
 | [anomalyco/opencode#66903](https://github.com/anomalyco/opencode/pull/66903) | fix(desktop): mirror expired cookie deletions to the partner store | 2026-11-28 | open |
 | [anomalyco/opencode#66810](https://github.com/anomalyco/opencode/pull/66810) | fix(app): polyfill URL.parse for Safari before 18 | 2026-11-27 | open |
@@ -18,7 +20,7 @@ _last synced · 2026-11-28_ · [← back to profile](README.md)
 | [gaurav0107/superhuman#40](https://github.com/gaurav0107/superhuman/pull/40) | docs(readme): showcase layout, and claims that match the plugin | 2026-11-25 | 2026-11-25 |
 | [gaurav0107/superhuman-oss-website#3](https://github.com/gaurav0107/superhuman-oss-website/pull/3) | Rebuild the site in the Workbench brand, and add the Merge Wall | 2026-11-25 | 2026-11-25 |
 | [ZhuLinsen/daily_stock_analysis#2650](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2650) | fix(web): show built-in strategy names in English when UI language is EN | 2026-11-25 | 2026-11-25 |
-| [HKUDS/DeepTutor#2934](https://github.com/HKUDS/DeepTutor/pull/2934) | fix(mastery): keep language-course content in its target language | 2026-11-25 | open |
+| [HKUDS/DeepTutor#2934](https://github.com/HKUDS/DeepTutor/pull/2934) | fix(mastery): keep language-course content in its target language | 2026-11-25 | 2026-11-28 |
 | [keycloak/keycloak#55501](https://github.com/keycloak/keycloak/pull/55501) | Keep custom HTTPS truststore type when a PEM server certificate is configured | 2026-11-25 | draft |
 | [ionic-team/ionic-framework#31814](https://github.com/ionic-team/ionic-framework/pull/31814) | fix(angular): set tabs outlet before emitting ionTabsWillChange | 2026-11-24 | open |
 | [lidge-jun/opencodex#9071](https://github.com/lidge-jun/opencodex/pull/9071) | fix(opencode): write the loopback placeholder key for the keyless listener | 2026-11-23 | 2026-11-25 |
@@ -333,10 +335,11 @@ _last synced · 2026-11-28_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [cheaper-inference/OmniRoute#21525](https://github.com/cheaper-inference/OmniRoute/pull/21525) | fix(resilience): say the queue-budget 503 is local and how to clear it | 2026-11-28 |
+| [rtk-ai/rtk#5331](https://github.com/rtk-ai/rtk/pull/5331) | fix(git): print git show's bytes for a ref, tag or tree that is not a commit | 2026-11-28 |
 | [anomalyco/opencode#66913](https://github.com/anomalyco/opencode/pull/66913) | fix(core): bound the wait for a background compaction summary | 2026-11-28 |
 | [anomalyco/opencode#66903](https://github.com/anomalyco/opencode/pull/66903) | fix(desktop): mirror expired cookie deletions to the partner store | 2026-11-28 |
 | [anomalyco/opencode#66810](https://github.com/anomalyco/opencode/pull/66810) | fix(app): polyfill URL.parse for Safari before 18 | 2026-11-27 |
-| [HKUDS/DeepTutor#2934](https://github.com/HKUDS/DeepTutor/pull/2934) | fix(mastery): keep language-course content in its target language | 2026-11-25 |
 | [keycloak/keycloak#55501](https://github.com/keycloak/keycloak/pull/55501) | Keep custom HTTPS truststore type when a PEM server certificate is configured | 2026-11-25 |
 | [ionic-team/ionic-framework#31814](https://github.com/ionic-team/ionic-framework/pull/31814) | fix(angular): set tabs outlet before emitting ionTabsWillChange | 2026-11-24 |
 | [affaan-m/ECC#4097](https://github.com/affaan-m/ECC/pull/4097) | fix(antigravity): match current file tool names and Path argument in hooks | 2026-11-22 |
