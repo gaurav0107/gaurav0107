@@ -1,15 +1,19 @@
 # Pull requests
 
-_last synced · 2026-11-29_ · [← back to profile](README.md)
+_last synced · 2026-11-30_ · [← back to profile](README.md)
 
-**202** merged · **87** open
+**204** merged · **89** open
 
 ## By month opened
 
-### November 2026 · 73 opened · 37 merged
+### November 2026 · 77 opened · 39 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [clash-verge-rev/clash-verge-rev#8772](https://github.com/clash-verge-rev/clash-verge-rev/pull/8772) | fix(proxies): let newer core health checks replace cached manual delays | 2026-11-30 | open |
+| [ClickHouse/ClickHouse#135558](https://github.com/ClickHouse/ClickHouse/pull/135558) | Fix IN subqueries of a Merge row policy in a read shipped as a serialized query plan | 2026-11-30 | open |
+| [ClickHouse/ClickHouse#135508](https://github.com/ClickHouse/ClickHouse/pull/135508) | Accept wide integer offset and length in arraySlice on QBit | 2026-11-29 | 2026-11-30 |
+| [ClickHouse/ClickHouse#135499](https://github.com/ClickHouse/ClickHouse/pull/135499) | Reject SYSTEM queries with an incomplete FROM clause | 2026-11-29 | open |
 | [cheaper-inference/OmniRoute#21525](https://github.com/cheaper-inference/OmniRoute/pull/21525) | fix(resilience): say the queue-budget 503 is local and how to clear it | 2026-11-28 | open |
 | [rtk-ai/rtk#5331](https://github.com/rtk-ai/rtk/pull/5331) | fix(git): print git show's bytes for a ref, tag or tree that is not a commit | 2026-11-28 | open |
 | [anomalyco/opencode#66913](https://github.com/anomalyco/opencode/pull/66913) | fix(core): bound the wait for a background compaction summary | 2026-11-28 | open |
@@ -21,18 +25,18 @@ _last synced · 2026-11-29_ · [← back to profile](README.md)
 | [gaurav0107/superhuman-oss-website#3](https://github.com/gaurav0107/superhuman-oss-website/pull/3) | Rebuild the site in the Workbench brand, and add the Merge Wall | 2026-11-25 | 2026-11-25 |
 | [ZhuLinsen/daily_stock_analysis#2650](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2650) | fix(web): show built-in strategy names in English when UI language is EN | 2026-11-25 | 2026-11-25 |
 | [HKUDS/DeepTutor#2934](https://github.com/HKUDS/DeepTutor/pull/2934) | fix(mastery): keep language-course content in its target language | 2026-11-25 | 2026-11-28 |
-| [keycloak/keycloak#55501](https://github.com/keycloak/keycloak/pull/55501) | Keep custom HTTPS truststore type when a PEM server certificate is configured | 2026-11-25 | draft |
+| [keycloak/keycloak#55501](https://github.com/keycloak/keycloak/pull/55501) | Keep custom HTTPS truststore type when a PEM server certificate is configured | 2026-11-25 | open |
 | [ionic-team/ionic-framework#31814](https://github.com/ionic-team/ionic-framework/pull/31814) | fix(angular): set tabs outlet before emitting ionTabsWillChange | 2026-11-24 | open |
 | [lidge-jun/opencodex#9071](https://github.com/lidge-jun/opencodex/pull/9071) | fix(opencode): write the loopback placeholder key for the keyless listener | 2026-11-23 | 2026-11-25 |
 | [2dust/v2rayNG#6500](https://github.com/2dust/v2rayNG/pull/6500) | fix(sub): show proxy chain members for v2rayN subscription imports | 2026-11-23 | 2026-11-24 |
 | [affaan-m/ECC#4097](https://github.com/affaan-m/ECC/pull/4097) | fix(antigravity): match current file tool names and Path argument in hooks | 2026-11-22 | open |
-| [HKUDS/DeepTutor#2870](https://github.com/HKUDS/DeepTutor/pull/2870) | fix(rag): keep figure captions out of the chunk metadata budget | 2026-11-22 | draft |
+| [HKUDS/DeepTutor#2870](https://github.com/HKUDS/DeepTutor/pull/2870) | fix(rag): keep figure captions out of the chunk metadata budget | 2026-11-22 | 2026-11-30 |
 | [marktext/marktext#6108](https://github.com/marktext/marktext/pull/6108) | fix: #6101 center unaligned table headers in the editor | 2026-11-21 | open |
 | [cheaper-inference/OmniRoute#20828](https://github.com/cheaper-inference/OmniRoute/pull/20828) | fix(build): keep the image optimizer from creating a disk cache in the install tree | 2026-11-20 | open |
 | [lidge-jun/opencodex#9021](https://github.com/lidge-jun/opencodex/pull/9021) | fix(combos): hop past a provider 413, keep proxy-owned 413s terminal (#9017) | 2026-11-20 | 2026-11-21 |
 | [gaurav0107/superhuman#39](https://github.com/gaurav0107/superhuman/pull/39) | feat: honor no-AI contribution policies; lowercase PR footer brand | 2026-11-20 | open |
 | [affaan-m/ECC#4039](https://github.com/affaan-m/ECC/pull/4039) | fix(hooks): create command logs owner-only and rotate them | 2026-11-19 | 2026-11-19 |
-| [Unleash/unleash#12824](https://github.com/Unleash/unleash/pull/12824) | fix: use whole-number y-axis ticks in the personal dashboard flag chart | 2026-11-18 | draft |
+| [Unleash/unleash#12824](https://github.com/Unleash/unleash/pull/12824) | fix: use whole-number y-axis ticks in the personal dashboard flag chart | 2026-11-18 | open |
 | [davila7/claude-code-templates#1612](https://github.com/davila7/claude-code-templates/pull/1612) | fix(mods): jev-model-router hooks agent.spawn only when routeSubagentModel is on | 2026-11-18 | open |
 | [Significant-Gravitas/AutoGPT#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's library, not the admin's | 2026-11-17 | open |
 | [Significant-Gravitas/AutoGPT#16855](https://github.com/Significant-Gravitas/AutoGPT/pull/16855) | fix(backend): skip the workflow join when an expert's credentials are already seeded | 2026-11-17 | open |
@@ -51,7 +55,7 @@ _last synced · 2026-11-29_ · [← back to profile](README.md)
 | [davila7/claude-code-templates#1507](https://github.com/davila7/claude-code-templates/pull/1507) | fix(skills): rag-qdrant uses query_points instead of the removed search API | 2026-11-10 | open |
 | [go-gitea/gitea#40306](https://github.com/go-gitea/gitea/pull/40306) | fix(packages): rebuild repository index after removing a package | 2026-11-10 | 2026-11-10 |
 | [cheaper-inference/OmniRoute#19603](https://github.com/cheaper-inference/OmniRoute/pull/19603) | fix(dashboard): skip the onboarding password step when a password is already set | 2026-11-10 | 2026-11-12 |
-| [go-gitea/gitea#40301](https://github.com/go-gitea/gitea/pull/40301) | enhance(api): expose label exclusive order | 2026-11-10 | draft |
+| [go-gitea/gitea#40301](https://github.com/go-gitea/gitea/pull/40301) | enhance(api): expose label exclusive order | 2026-11-10 | open |
 | [go-gitea/gitea#40299](https://github.com/go-gitea/gitea/pull/40299) | fix(indexer): reindex issues when their projects change | 2026-11-09 | 2026-11-10 |
 | [cheaper-inference/OmniRoute#19579](https://github.com/cheaper-inference/OmniRoute/pull/19579) | fix(translator): keep Antigravity tool parameters named like schema keywords | 2026-11-09 | 2026-11-12 |
 | [tursodatabase/turso#11600](https://github.com/tursodatabase/turso/pull/11600) | tursopg: parse the text in a cast to uuid | 2026-11-08 | open |
@@ -89,7 +93,7 @@ _last synced · 2026-11-29_ · [← back to profile](README.md)
 | PR | title | opened | merged |
 |---|---|---|---|
 | [agno-agi/agno#11413](https://github.com/agno-agi/agno/pull/11413) | fix: keep session summary, compression and compaction settings across to_dict/from_dict | 2026-10-31 | open |
-| [go-gitea/gitea#40139](https://github.com/go-gitea/gitea/pull/40139) | fix(packages): cleanup rule keep count is used up by untagged container manifests | 2026-10-31 | draft |
+| [go-gitea/gitea#40139](https://github.com/go-gitea/gitea/pull/40139) | fix(packages): cleanup rule keep count is used up by untagged container manifests | 2026-10-31 | open |
 | [aaif-goose/goose#13248](https://github.com/aaif-goose/goose/pull/13248) | feat(cli): change thinking effort mid-session with /model --effort | 2026-10-30 | open |
 | [aaif-goose/goose#13239](https://github.com/aaif-goose/goose/pull/13239) | fix(litellm): use supports_vision from /model/info | 2026-10-30 | 2026-10-30 |
 | [expo/expo#52594](https://github.com/expo/expo/pull/52594) | [html-elements] Apply the system font size once to headings on Android and iOS | 2026-10-30 | open |
@@ -108,7 +112,7 @@ _last synced · 2026-11-29_ · [← back to profile](README.md)
 | [DeusData/codebase-memory-mcp#2760](https://github.com/DeusData/codebase-memory-mcp/pull/2760) | fix(extract): YAML walkers grow their stacks instead of capping content | 2026-10-22 | 2026-10-28 |
 | [DeusData/codebase-memory-mcp#2754](https://github.com/DeusData/codebase-memory-mcp/pull/2754) | fix(pipeline): a bare C reference never binds a struct Field | 2026-10-21 | 2026-10-29 |
 | [DeusData/codebase-memory-mcp#2752](https://github.com/DeusData/codebase-memory-mcp/pull/2752) | fix(routes): read Go 1.22 ServeMux method and host patterns | 2026-10-21 | 2026-10-31 |
-| [rtk-ai/rtk#4719](https://github.com/rtk-ai/rtk/pull/4719) | fix(hooks): resolve a relative CLAUDE_CONFIG_DIR against CLAUDE_PROJECT_DIR | 2026-10-21 | draft |
+| [rtk-ai/rtk#4719](https://github.com/rtk-ai/rtk/pull/4719) | fix(hooks): resolve a relative CLAUDE_CONFIG_DIR against CLAUDE_PROJECT_DIR | 2026-10-21 | open |
 | [DeusData/codebase-memory-mcp#2746](https://github.com/DeusData/codebase-memory-mcp/pull/2746) | fix(ts-lsp): resolve calls through renamed named imports | 2026-10-21 | 2026-10-29 |
 | [rtk-ai/rtk#4706](https://github.com/rtk-ai/rtk/pull/4706) | fix(telemetry): claim the daily ping in the send thread, not before it | 2026-10-21 | 2026-11-21 |
 | [affaan-m/ECC#3601](https://github.com/affaan-m/ECC/pull/3601) | fix(dashboard): keep the web dashboard running when no browser launcher is installed | 2026-10-16 | 2026-10-29 |
@@ -138,9 +142,9 @@ _last synced · 2026-11-29_ · [← back to profile](README.md)
 | [affaan-m/ECC#2606](https://github.com/affaan-m/ECC/pull/2606) | fix(continuous-learning-v2): warn when the observer never survives a hook invocation (#2489) | 2026-07-27 | 2026-08-12 |
 | [apache/superset#42489](https://github.com/apache/superset/pull/42489) | fix(core): stop discarding API errors that quote an HTML tag | 2026-07-27 | 2026-10-01 |
 | [ollama/ollama#17407](https://github.com/ollama/ollama/pull/17407) | api: coerce tool call arguments declared with oneOf | 2026-07-26 | open |
-| [microsoft/markitdown#2245](https://github.com/microsoft/markitdown/pull/2245) | fix: resolve Outlook 365 sender address and convert HTML-only message bodies | 2026-07-26 | draft |
+| [microsoft/markitdown#2245](https://github.com/microsoft/markitdown/pull/2245) | fix: resolve Outlook 365 sender address and convert HTML-only message bodies | 2026-07-26 | open |
 | [excalidraw/excalidraw#11764](https://github.com/excalidraw/excalidraw/pull/11764) | fix(packages/excalidraw): guard missing FontFace.unicodeRange in svg export | 2026-07-26 | open |
-| [Comfy-Org/ComfyUI#15093](https://github.com/Comfy-Org/ComfyUI/pull/15093) | Fix OFT/BOFT constraint scaling when loading lycoris models | 2026-07-26 | draft |
+| [Comfy-Org/ComfyUI#15093](https://github.com/Comfy-Org/ComfyUI/pull/15093) | Fix OFT/BOFT constraint scaling when loading lycoris models | 2026-07-26 | open |
 | [denoland/deno#36321](https://github.com/denoland/deno/pull/36321) | fix(ext/node): apply backpressure in Readable.toWeb() | 2026-07-26 | 2026-07-28 |
 | [langprobe/langprobe#56](https://github.com/langprobe/langprobe/pull/56) | docs(specs): editions-separation design — core / enterprise / cloud (#36) | 2026-07-26 | open |
 | [langprobe/langprobe#55](https://github.com/langprobe/langprobe/pull/55) | v2: full-site QA + LangSmith parity + UX pass | 2026-07-26 | 2026-07-26 |
@@ -148,14 +152,14 @@ _last synced · 2026-11-29_ · [← back to profile](README.md)
 | [LibreChat-AI/LibreChat#14415](https://github.com/LibreChat-AI/LibreChat/pull/14415) | 📧 fix: Add .msg (application/vnd.ms-outlook) Support to File Upload | 2026-07-23 | open |
 | [duckdb/duckdb#23946](https://github.com/duckdb/duckdb/pull/23946) | Match secret SCOPE only on URI component boundaries | 2026-07-19 | open |
 | [vectordotdev/vector#25895](https://github.com/vectordotdev/vector/pull/25895) | fix(file source): don't warn about empty files too small to fingerprint | 2026-07-19 | draft |
-| [beekeeper-studio/beekeeper-studio#4511](https://github.com/beekeeper-studio/beekeeper-studio/pull/4511) | Fix MongoDB Decimal128 rendering as raw bytes in table/JSON view | 2026-07-19 | draft |
+| [beekeeper-studio/beekeeper-studio#4511](https://github.com/beekeeper-studio/beekeeper-studio/pull/4511) | Fix MongoDB Decimal128 rendering as raw bytes in table/JSON view | 2026-07-19 | open |
 | [apache/superset#42220](https://github.com/apache/superset/pull/42220) | fix(select): exclude null-valued options from "Select all" count | 2026-07-19 | 2026-07-28 |
 | [gaurav0107/superhuman#30](https://github.com/gaurav0107/superhuman/pull/30) | fix(repo-finder): notes-only preferences fall back to defaults; overrides read '## filters' | 2026-07-19 | 2026-07-19 |
 | [nrwl/nx#36397](https://github.com/nrwl/nx/pull/36397) | fix(js): handle empty npm view output in release-publish executor | 2026-07-17 | 2026-09-15 |
 | [mitmproxy/mitmproxy#8326](https://github.com/mitmproxy/mitmproxy/pull/8326) | proxy: bracket IPv6 literals in upstream CONNECT authority | 2026-07-16 | 2026-07-17 |
 | [go-gitea/gitea#38479](https://github.com/go-gitea/gitea/pull/38479) | fix(packages): serve noarch Alpine index for any requested architecture | 2026-07-16 | 2026-07-16 |
 | [skylot/jadx#2918](https://github.com/skylot/jadx/pull/2918) | fix(core): restore enum initialized with external SGET field (#2618) | 2026-07-15 | open |
-| [meilisearch/meilisearch#6521](https://github.com/meilisearch/meilisearch/pull/6521) | Prune cancelled waiters from the search queue | 2026-07-15 | draft |
+| [meilisearch/meilisearch#6521](https://github.com/meilisearch/meilisearch/pull/6521) | Prune cancelled waiters from the search queue | 2026-07-15 | open |
 | [ClickHouse/ClickHouse#110618](https://github.com/ClickHouse/ClickHouse/pull/110618) | Parsers: make normalizedQueryHash fold signs in literal lists like normalizeQuery | 2026-07-15 | draft |
 | [reflex-dev/reflex#6776](https://github.com/reflex-dev/reflex/pull/6776) | fix(init): declare RadixThemesPlugin in default rxconfig template | 2026-07-15 | 2026-08-07 |
 | [unslothai/unsloth#7156](https://github.com/unslothai/unsloth/pull/7156) | Studio: add option to disable the in-memory API monitor | 2026-07-15 | 2026-07-28 |
@@ -260,7 +264,7 @@ _last synced · 2026-11-29_ · [← back to profile](README.md)
 | [langprobe/langprobe#4](https://github.com/langprobe/langprobe/pull/4) | Unblock deploy: green ci (ruff + next lint) | 2026-06-07 | 2026-06-07 |
 | [langprobe/langprobe#3](https://github.com/langprobe/langprobe/pull/3) | Multi-tenancy seam: tenant columns, resolver, quotas, sharded ingest | 2026-06-07 | 2026-06-07 |
 | [langprobe/langprobe#2](https://github.com/langprobe/langprobe/pull/2) | feat(web): provider-grouped ModelPicker for the LiteLLM matrix | 2026-06-06 | 2026-06-06 |
-| [pingcap/tidb#69006](https://github.com/pingcap/tidb/pull/69006) | executor, planner: push down table_id/index_id filters for tiflash_indexes (#68821) | 2026-06-06 | draft |
+| [pingcap/tidb#69006](https://github.com/pingcap/tidb/pull/69006) | executor, planner: push down table_id/index_id filters for tiflash_indexes (#68821) | 2026-06-06 | open |
 | [langprobe/langprobe#1](https://github.com/langprobe/langprobe/pull/1) | feat: LiteLLM dispatch gateway + project-scoped credentials | 2026-06-06 | 2026-06-06 |
 | [pingcap/tidb#69005](https://github.com/pingcap/tidb/pull/69005) | session: avoid scan-concurrency cap-to-2 for non-transactional DML shard discovery | 2026-06-06 | draft |
 | [lima-vm/lima#5090](https://github.com/lima-vm/lima/pull/5090) | limayaml: do not default containerd.user=true on non-Linux guests | 2026-06-06 | 2026-06-10 |
@@ -335,6 +339,9 @@ _last synced · 2026-11-29_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [clash-verge-rev/clash-verge-rev#8772](https://github.com/clash-verge-rev/clash-verge-rev/pull/8772) | fix(proxies): let newer core health checks replace cached manual delays | 2026-11-30 |
+| [ClickHouse/ClickHouse#135558](https://github.com/ClickHouse/ClickHouse/pull/135558) | Fix IN subqueries of a Merge row policy in a read shipped as a serialized query plan | 2026-11-30 |
+| [ClickHouse/ClickHouse#135499](https://github.com/ClickHouse/ClickHouse/pull/135499) | Reject SYSTEM queries with an incomplete FROM clause | 2026-11-29 |
 | [cheaper-inference/OmniRoute#21525](https://github.com/cheaper-inference/OmniRoute/pull/21525) | fix(resilience): say the queue-budget 503 is local and how to clear it | 2026-11-28 |
 | [rtk-ai/rtk#5331](https://github.com/rtk-ai/rtk/pull/5331) | fix(git): print git show's bytes for a ref, tag or tree that is not a commit | 2026-11-28 |
 | [anomalyco/opencode#66913](https://github.com/anomalyco/opencode/pull/66913) | fix(core): bound the wait for a background compaction summary | 2026-11-28 |
@@ -343,7 +350,6 @@ _last synced · 2026-11-29_ · [← back to profile](README.md)
 | [keycloak/keycloak#55501](https://github.com/keycloak/keycloak/pull/55501) | Keep custom HTTPS truststore type when a PEM server certificate is configured | 2026-11-25 |
 | [ionic-team/ionic-framework#31814](https://github.com/ionic-team/ionic-framework/pull/31814) | fix(angular): set tabs outlet before emitting ionTabsWillChange | 2026-11-24 |
 | [affaan-m/ECC#4097](https://github.com/affaan-m/ECC/pull/4097) | fix(antigravity): match current file tool names and Path argument in hooks | 2026-11-22 |
-| [HKUDS/DeepTutor#2870](https://github.com/HKUDS/DeepTutor/pull/2870) | fix(rag): keep figure captions out of the chunk metadata budget | 2026-11-22 |
 | [marktext/marktext#6108](https://github.com/marktext/marktext/pull/6108) | fix: #6101 center unaligned table headers in the editor | 2026-11-21 |
 | [cheaper-inference/OmniRoute#20828](https://github.com/cheaper-inference/OmniRoute/pull/20828) | fix(build): keep the image optimizer from creating a disk cache in the install tree | 2026-11-20 |
 | [gaurav0107/superhuman#39](https://github.com/gaurav0107/superhuman/pull/39) | feat: honor no-AI contribution policies; lowercase PR footer brand | 2026-11-20 |
