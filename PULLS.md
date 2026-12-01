@@ -1,19 +1,28 @@
 # Pull requests
 
-_last synced · 2026-11-30_ · [← back to profile](README.md)
+_last synced · 2026-12-01_ · [← back to profile](README.md)
 
-**204** merged · **89** open
+**206** merged · **91** open
 
 ## By month opened
 
-### November 2026 · 77 opened · 39 merged
+### December 2026 · 3 opened · 1 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [ClickHouse/ClickHouse#135968](https://github.com/ClickHouse/ClickHouse/pull/135968) | Allow CAST from 128-bit and 256-bit integers to Decimal | 2026-12-01 | open |
+| [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
+| [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
+
+### November 2026 · 78 opened · 40 merged
+
+| PR | title | opened | merged |
+|---|---|---|---|
+| [flutter/flutter#197593](https://github.com/flutter/flutter/pull/197593) | [flutter_tools] Don't crash the debug adapter on malformed UTF-8 in stdout | 2026-11-30 | draft |
 | [clash-verge-rev/clash-verge-rev#8772](https://github.com/clash-verge-rev/clash-verge-rev/pull/8772) | fix(proxies): let newer core health checks replace cached manual delays | 2026-11-30 | open |
 | [ClickHouse/ClickHouse#135558](https://github.com/ClickHouse/ClickHouse/pull/135558) | Fix IN subqueries of a Merge row policy in a read shipped as a serialized query plan | 2026-11-30 | open |
 | [ClickHouse/ClickHouse#135508](https://github.com/ClickHouse/ClickHouse/pull/135508) | Accept wide integer offset and length in arraySlice on QBit | 2026-11-29 | 2026-11-30 |
-| [ClickHouse/ClickHouse#135499](https://github.com/ClickHouse/ClickHouse/pull/135499) | Reject SYSTEM queries with an incomplete FROM clause | 2026-11-29 | open |
+| [ClickHouse/ClickHouse#135499](https://github.com/ClickHouse/ClickHouse/pull/135499) | Reject SYSTEM queries with an incomplete FROM clause | 2026-11-29 | 2026-12-01 |
 | [cheaper-inference/OmniRoute#21525](https://github.com/cheaper-inference/OmniRoute/pull/21525) | fix(resilience): say the queue-budget 503 is local and how to clear it | 2026-11-28 | open |
 | [rtk-ai/rtk#5331](https://github.com/rtk-ai/rtk/pull/5331) | fix(git): print git show's bytes for a ref, tag or tree that is not a commit | 2026-11-28 | open |
 | [anomalyco/opencode#66913](https://github.com/anomalyco/opencode/pull/66913) | fix(core): bound the wait for a background compaction summary | 2026-11-28 | open |
@@ -339,9 +348,11 @@ _last synced · 2026-11-30_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [ClickHouse/ClickHouse#135968](https://github.com/ClickHouse/ClickHouse/pull/135968) | Allow CAST from 128-bit and 256-bit integers to Decimal | 2026-12-01 |
+| [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 |
+| [flutter/flutter#197593](https://github.com/flutter/flutter/pull/197593) | [flutter_tools] Don't crash the debug adapter on malformed UTF-8 in stdout | 2026-11-30 |
 | [clash-verge-rev/clash-verge-rev#8772](https://github.com/clash-verge-rev/clash-verge-rev/pull/8772) | fix(proxies): let newer core health checks replace cached manual delays | 2026-11-30 |
 | [ClickHouse/ClickHouse#135558](https://github.com/ClickHouse/ClickHouse/pull/135558) | Fix IN subqueries of a Merge row policy in a read shipped as a serialized query plan | 2026-11-30 |
-| [ClickHouse/ClickHouse#135499](https://github.com/ClickHouse/ClickHouse/pull/135499) | Reject SYSTEM queries with an incomplete FROM clause | 2026-11-29 |
 | [cheaper-inference/OmniRoute#21525](https://github.com/cheaper-inference/OmniRoute/pull/21525) | fix(resilience): say the queue-budget 503 is local and how to clear it | 2026-11-28 |
 | [rtk-ai/rtk#5331](https://github.com/rtk-ai/rtk/pull/5331) | fix(git): print git show's bytes for a ref, tag or tree that is not a commit | 2026-11-28 |
 | [anomalyco/opencode#66913](https://github.com/anomalyco/opencode/pull/66913) | fix(core): bound the wait for a background compaction summary | 2026-11-28 |
