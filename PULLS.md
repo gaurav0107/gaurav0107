@@ -1,15 +1,18 @@
 # Pull requests
 
-_last synced · 2026-12-01_ · [← back to profile](README.md)
+_last synced · 2026-12-03_ · [← back to profile](README.md)
 
-**206** merged · **91** open
+**206** merged · **94** open
 
 ## By month opened
 
-### December 2026 · 3 opened · 1 merged
+### December 2026 · 6 opened · 1 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 | open |
+| [HKUDS/DeepTutor#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(rag): keep PageIndex page images out of tool-message text | 2026-12-02 | open |
+| [apache/superset#46810](https://github.com/apache/superset/pull/46810) | fix(cache): warm charts with dashboard native time grain and column defaults | 2026-12-02 | open |
 | [ClickHouse/ClickHouse#135968](https://github.com/ClickHouse/ClickHouse/pull/135968) | Allow CAST from 128-bit and 256-bit integers to Decimal | 2026-12-01 | open |
 | [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
@@ -348,6 +351,9 @@ _last synced · 2026-12-01_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 |
+| [HKUDS/DeepTutor#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(rag): keep PageIndex page images out of tool-message text | 2026-12-02 |
+| [apache/superset#46810](https://github.com/apache/superset/pull/46810) | fix(cache): warm charts with dashboard native time grain and column defaults | 2026-12-02 |
 | [ClickHouse/ClickHouse#135968](https://github.com/ClickHouse/ClickHouse/pull/135968) | Allow CAST from 128-bit and 256-bit integers to Decimal | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 |
 | [flutter/flutter#197593](https://github.com/flutter/flutter/pull/197593) | [flutter_tools] Don't crash the debug adapter on malformed UTF-8 in stdout | 2026-11-30 |
