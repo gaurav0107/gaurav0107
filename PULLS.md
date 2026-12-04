@@ -1,23 +1,26 @@
 # Pull requests
 
-_last synced · 2026-12-03_ · [← back to profile](README.md)
+_last synced · 2026-12-04_ · [← back to profile](README.md)
 
-**206** merged · **94** open
+**207** merged · **93** open
 
 ## By month opened
 
-### December 2026 · 6 opened · 1 merged
+### December 2026 · 9 opened · 2 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [HKUDS/DeepTutor#3243](https://github.com/HKUDS/DeepTutor/pull/3243) | fix(desktop): ship the Linux deb with root-owned, non-writable files | 2026-12-04 | open |
+| [affaan-m/ECC#4221](https://github.com/affaan-m/ECC/pull/4221) | fix(skill-stocktake): pass the scan inventory to jq on stdin, not argv | 2026-12-03 | open |
+| [apache/superset#46872](https://github.com/apache/superset/pull/46872) | fix(dashboard): pin label colors when the stored map is missing rendered labels | 2026-12-03 | open |
 | [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 | open |
 | [HKUDS/DeepTutor#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(rag): keep PageIndex page images out of tool-message text | 2026-12-02 | open |
-| [apache/superset#46810](https://github.com/apache/superset/pull/46810) | fix(cache): warm charts with dashboard native time grain and column defaults | 2026-12-02 | open |
+| [apache/superset#46810](https://github.com/apache/superset/pull/46810) | fix(cache): warm charts with dashboard native time grain and column defaults | 2026-12-02 | 2026-12-03 |
 | [ClickHouse/ClickHouse#135968](https://github.com/ClickHouse/ClickHouse/pull/135968) | Allow CAST from 128-bit and 256-bit integers to Decimal | 2026-12-01 | open |
 | [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
 
-### November 2026 · 78 opened · 40 merged
+### November 2026 · 77 opened · 40 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -48,7 +51,6 @@ _last synced · 2026-12-03_ · [← back to profile](README.md)
 | [lidge-jun/opencodex#9021](https://github.com/lidge-jun/opencodex/pull/9021) | fix(combos): hop past a provider 413, keep proxy-owned 413s terminal (#9017) | 2026-11-20 | 2026-11-21 |
 | [gaurav0107/superhuman#39](https://github.com/gaurav0107/superhuman/pull/39) | feat: honor no-AI contribution policies; lowercase PR footer brand | 2026-11-20 | open |
 | [affaan-m/ECC#4039](https://github.com/affaan-m/ECC/pull/4039) | fix(hooks): create command logs owner-only and rotate them | 2026-11-19 | 2026-11-19 |
-| [Unleash/unleash#12824](https://github.com/Unleash/unleash/pull/12824) | fix: use whole-number y-axis ticks in the personal dashboard flag chart | 2026-11-18 | open |
 | [davila7/claude-code-templates#1612](https://github.com/davila7/claude-code-templates/pull/1612) | fix(mods): jev-model-router hooks agent.spawn only when routeSubagentModel is on | 2026-11-18 | open |
 | [Significant-Gravitas/AutoGPT#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's library, not the admin's | 2026-11-17 | open |
 | [Significant-Gravitas/AutoGPT#16855](https://github.com/Significant-Gravitas/AutoGPT/pull/16855) | fix(backend): skip the workflow join when an expert's credentials are already seeded | 2026-11-17 | open |
@@ -70,7 +72,7 @@ _last synced · 2026-12-03_ · [← back to profile](README.md)
 | [go-gitea/gitea#40301](https://github.com/go-gitea/gitea/pull/40301) | enhance(api): expose label exclusive order | 2026-11-10 | open |
 | [go-gitea/gitea#40299](https://github.com/go-gitea/gitea/pull/40299) | fix(indexer): reindex issues when their projects change | 2026-11-09 | 2026-11-10 |
 | [cheaper-inference/OmniRoute#19579](https://github.com/cheaper-inference/OmniRoute/pull/19579) | fix(translator): keep Antigravity tool parameters named like schema keywords | 2026-11-09 | 2026-11-12 |
-| [tursodatabase/turso#11600](https://github.com/tursodatabase/turso/pull/11600) | tursopg: parse the text in a cast to uuid | 2026-11-08 | open |
+| [tursodatabase/turso#11600](https://github.com/tursodatabase/turso/pull/11600) | tursopg: test that a cast to uuid parses the text | 2026-11-08 | open |
 | [bunkerity/bunkerweb#4155](https://github.com/bunkerity/bunkerweb/pull/4155) | feat(ui): confirm before enabling PROXY protocol in global settings | 2026-11-08 | open |
 | [tursodatabase/turso#11593](https://github.com/tursodatabase/turso/pull/11593) | core/translate: leave IF NOT EXISTS out of a virtual table's stored SQL | 2026-11-08 | open |
 | [lidge-jun/opencodex#8327](https://github.com/lidge-jun/opencodex/pull/8327) | fix(oauth): stop killing blocked Claude Keychain reads | 2026-11-08 | 2026-11-09 |
@@ -100,16 +102,14 @@ _last synced · 2026-12-03_ · [← back to profile](README.md)
 | [jackwener/OpenCLI#2754](https://github.com/jackwener/OpenCLI/pull/2754) | fix(jd): fail typed when search redirects to login instead of returning empty results | 2026-11-01 | 2026-11-05 |
 | [go-gitea/gitea#40153](https://github.com/go-gitea/gitea/pull/40153) | fix(api): keep wiki page name when editing with an empty title | 2026-11-01 | 2026-11-03 |
 
-### October 2026 · 33 opened · 23 merged
+### October 2026 · 31 opened · 23 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
 | [agno-agi/agno#11413](https://github.com/agno-agi/agno/pull/11413) | fix: keep session summary, compression and compaction settings across to_dict/from_dict | 2026-10-31 | open |
 | [go-gitea/gitea#40139](https://github.com/go-gitea/gitea/pull/40139) | fix(packages): cleanup rule keep count is used up by untagged container manifests | 2026-10-31 | open |
-| [aaif-goose/goose#13248](https://github.com/aaif-goose/goose/pull/13248) | feat(cli): change thinking effort mid-session with /model --effort | 2026-10-30 | open |
 | [aaif-goose/goose#13239](https://github.com/aaif-goose/goose/pull/13239) | fix(litellm): use supports_vision from /model/info | 2026-10-30 | 2026-10-30 |
 | [expo/expo#52594](https://github.com/expo/expo/pull/52594) | [html-elements] Apply the system font size once to headings on Android and iOS | 2026-10-30 | open |
-| [expo/expo#52583](https://github.com/expo/expo/pull/52583) | [file-system] Report upload and download task progress as numbers on iOS | 2026-10-30 | draft |
 | [AstrBotDevs/AstrBot#10843](https://github.com/AstrBotDevs/AstrBot/pull/10843) | fix(lark): keep token diagnostics for platform policy errors | 2026-10-29 | open |
 | [headroomlabs-ai/headroom#4506](https://github.com/headroomlabs-ai/headroom/pull/4506) | fix(proxy): keep Gemini memory context on entries with non-text parts | 2026-10-27 | 2026-11-05 |
 | [reflex-dev/reflex#7670](https://github.com/reflex-dev/reflex/pull/7670) | fix(hosting-cli): fail cloud config when PyYAML is missing | 2026-10-27 | 2026-11-03 |
@@ -351,9 +351,11 @@ _last synced · 2026-12-03_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [HKUDS/DeepTutor#3243](https://github.com/HKUDS/DeepTutor/pull/3243) | fix(desktop): ship the Linux deb with root-owned, non-writable files | 2026-12-04 |
+| [affaan-m/ECC#4221](https://github.com/affaan-m/ECC/pull/4221) | fix(skill-stocktake): pass the scan inventory to jq on stdin, not argv | 2026-12-03 |
+| [apache/superset#46872](https://github.com/apache/superset/pull/46872) | fix(dashboard): pin label colors when the stored map is missing rendered labels | 2026-12-03 |
 | [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 |
 | [HKUDS/DeepTutor#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(rag): keep PageIndex page images out of tool-message text | 2026-12-02 |
-| [apache/superset#46810](https://github.com/apache/superset/pull/46810) | fix(cache): warm charts with dashboard native time grain and column defaults | 2026-12-02 |
 | [ClickHouse/ClickHouse#135968](https://github.com/ClickHouse/ClickHouse/pull/135968) | Allow CAST from 128-bit and 256-bit integers to Decimal | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 |
 | [flutter/flutter#197593](https://github.com/flutter/flutter/pull/197593) | [flutter_tools] Don't crash the debug adapter on malformed UTF-8 in stdout | 2026-11-30 |
@@ -370,7 +372,6 @@ _last synced · 2026-12-03_ · [← back to profile](README.md)
 | [marktext/marktext#6108](https://github.com/marktext/marktext/pull/6108) | fix: #6101 center unaligned table headers in the editor | 2026-11-21 |
 | [cheaper-inference/OmniRoute#20828](https://github.com/cheaper-inference/OmniRoute/pull/20828) | fix(build): keep the image optimizer from creating a disk cache in the install tree | 2026-11-20 |
 | [gaurav0107/superhuman#39](https://github.com/gaurav0107/superhuman/pull/39) | feat: honor no-AI contribution policies; lowercase PR footer brand | 2026-11-20 |
-| [Unleash/unleash#12824](https://github.com/Unleash/unleash/pull/12824) | fix: use whole-number y-axis ticks in the personal dashboard flag chart | 2026-11-18 |
 | [davila7/claude-code-templates#1612](https://github.com/davila7/claude-code-templates/pull/1612) | fix(mods): jev-model-router hooks agent.spawn only when routeSubagentModel is on | 2026-11-18 |
 | [Significant-Gravitas/AutoGPT#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's library, not the admin's | 2026-11-17 |
 | [Significant-Gravitas/AutoGPT#16855](https://github.com/Significant-Gravitas/AutoGPT/pull/16855) | fix(backend): skip the workflow join when an expert's credentials are already seeded | 2026-11-17 |
@@ -383,7 +384,7 @@ _last synced · 2026-12-03_ · [← back to profile](README.md)
 | [eosphoros-ai/DB-GPT#3374](https://github.com/eosphoros-ai/DB-GPT/pull/3374) | fix(sandbox): kill CLI sandbox commands when the request is cancelled | 2026-11-10 |
 | [davila7/claude-code-templates#1507](https://github.com/davila7/claude-code-templates/pull/1507) | fix(skills): rag-qdrant uses query_points instead of the removed search API | 2026-11-10 |
 | [go-gitea/gitea#40301](https://github.com/go-gitea/gitea/pull/40301) | enhance(api): expose label exclusive order | 2026-11-10 |
-| [tursodatabase/turso#11600](https://github.com/tursodatabase/turso/pull/11600) | tursopg: parse the text in a cast to uuid | 2026-11-08 |
+| [tursodatabase/turso#11600](https://github.com/tursodatabase/turso/pull/11600) | tursopg: test that a cast to uuid parses the text | 2026-11-08 |
 | [bunkerity/bunkerweb#4155](https://github.com/bunkerity/bunkerweb/pull/4155) | feat(ui): confirm before enabling PROXY protocol in global settings | 2026-11-08 |
 | [tursodatabase/turso#11593](https://github.com/tursodatabase/turso/pull/11593) | core/translate: leave IF NOT EXISTS out of a virtual table's stored SQL | 2026-11-08 |
 | [eosphoros-ai/DB-GPT#3364](https://github.com/eosphoros-ai/DB-GPT/pull/3364) | fix(datasource): reflect table metadata lazily in RDBMSConnector | 2026-11-06 |
@@ -396,9 +397,7 @@ _last synced · 2026-12-03_ · [← back to profile](README.md)
 | [robotframework/robotframework#5841](https://github.com/robotframework/robotframework/pull/5841) | Libdoc: Preserve Markdown docs in spec files by default | 2026-11-02 |
 | [agno-agi/agno#11413](https://github.com/agno-agi/agno/pull/11413) | fix: keep session summary, compression and compaction settings across to_dict/from_dict | 2026-10-31 |
 | [go-gitea/gitea#40139](https://github.com/go-gitea/gitea/pull/40139) | fix(packages): cleanup rule keep count is used up by untagged container manifests | 2026-10-31 |
-| [aaif-goose/goose#13248](https://github.com/aaif-goose/goose/pull/13248) | feat(cli): change thinking effort mid-session with /model --effort | 2026-10-30 |
 | [expo/expo#52594](https://github.com/expo/expo/pull/52594) | [html-elements] Apply the system font size once to headings on Android and iOS | 2026-10-30 |
-| [expo/expo#52583](https://github.com/expo/expo/pull/52583) | [file-system] Report upload and download task progress as numbers on iOS | 2026-10-30 |
 | [AstrBotDevs/AstrBot#10843](https://github.com/AstrBotDevs/AstrBot/pull/10843) | fix(lark): keep token diagnostics for platform policy errors | 2026-10-29 |
 | [rtk-ai/rtk#4719](https://github.com/rtk-ai/rtk/pull/4719) | fix(hooks): resolve a relative CLAUDE_CONFIG_DIR against CLAUDE_PROJECT_DIR | 2026-10-21 |
 | [obra/superpowers#2504](https://github.com/obra/superpowers/pull/2504) | fix(codex): fall back to sha256sum when shasum is unavailable | 2026-10-12 |
