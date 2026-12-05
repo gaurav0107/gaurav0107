@@ -1,15 +1,17 @@
 # Pull requests
 
-_last synced · 2026-12-04_ · [← back to profile](README.md)
+_last synced · 2026-12-05_ · [← back to profile](README.md)
 
-**207** merged · **93** open
+**209** merged · **92** open
 
 ## By month opened
 
-### December 2026 · 9 opened · 2 merged
+### December 2026 · 11 opened · 2 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [affaan-m/ECC#4233](https://github.com/affaan-m/ECC/pull/4233) | fix(hooks): let MCP calls through when the workspace probe is skipped | 2026-12-05 | open |
+| [HKUDS/DeepTutor#3246](https://github.com/HKUDS/DeepTutor/pull/3246) | fix(web): keep My Agents selection in custom workspaces | 2026-12-04 | open |
 | [HKUDS/DeepTutor#3243](https://github.com/HKUDS/DeepTutor/pull/3243) | fix(desktop): ship the Linux deb with root-owned, non-writable files | 2026-12-04 | open |
 | [affaan-m/ECC#4221](https://github.com/affaan-m/ECC/pull/4221) | fix(skill-stocktake): pass the scan inventory to jq on stdin, not argv | 2026-12-03 | open |
 | [apache/superset#46872](https://github.com/apache/superset/pull/46872) | fix(dashboard): pin label colors when the stored map is missing rendered labels | 2026-12-03 | open |
@@ -20,7 +22,7 @@ _last synced · 2026-12-04_ · [← back to profile](README.md)
 | [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
 
-### November 2026 · 77 opened · 40 merged
+### November 2026 · 77 opened · 42 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -40,7 +42,7 @@ _last synced · 2026-12-04_ · [← back to profile](README.md)
 | [gaurav0107/superhuman-oss-website#3](https://github.com/gaurav0107/superhuman-oss-website/pull/3) | Rebuild the site in the Workbench brand, and add the Merge Wall | 2026-11-25 | 2026-11-25 |
 | [ZhuLinsen/daily_stock_analysis#2650](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2650) | fix(web): show built-in strategy names in English when UI language is EN | 2026-11-25 | 2026-11-25 |
 | [HKUDS/DeepTutor#2934](https://github.com/HKUDS/DeepTutor/pull/2934) | fix(mastery): keep language-course content in its target language | 2026-11-25 | 2026-11-28 |
-| [keycloak/keycloak#55501](https://github.com/keycloak/keycloak/pull/55501) | Keep custom HTTPS truststore type when a PEM server certificate is configured | 2026-11-25 | open |
+| [keycloak/keycloak#55501](https://github.com/keycloak/keycloak/pull/55501) | Keep custom HTTPS truststore type when a PEM server certificate is configured | 2026-11-25 | 2026-12-04 |
 | [ionic-team/ionic-framework#31814](https://github.com/ionic-team/ionic-framework/pull/31814) | fix(angular): set tabs outlet before emitting ionTabsWillChange | 2026-11-24 | open |
 | [lidge-jun/opencodex#9071](https://github.com/lidge-jun/opencodex/pull/9071) | fix(opencode): write the loopback placeholder key for the keyless listener | 2026-11-23 | 2026-11-25 |
 | [2dust/v2rayNG#6500](https://github.com/2dust/v2rayNG/pull/6500) | fix(sub): show proxy chain members for v2rayN subscription imports | 2026-11-23 | 2026-11-24 |
@@ -73,7 +75,7 @@ _last synced · 2026-12-04_ · [← back to profile](README.md)
 | [go-gitea/gitea#40299](https://github.com/go-gitea/gitea/pull/40299) | fix(indexer): reindex issues when their projects change | 2026-11-09 | 2026-11-10 |
 | [cheaper-inference/OmniRoute#19579](https://github.com/cheaper-inference/OmniRoute/pull/19579) | fix(translator): keep Antigravity tool parameters named like schema keywords | 2026-11-09 | 2026-11-12 |
 | [tursodatabase/turso#11600](https://github.com/tursodatabase/turso/pull/11600) | tursopg: test that a cast to uuid parses the text | 2026-11-08 | open |
-| [bunkerity/bunkerweb#4155](https://github.com/bunkerity/bunkerweb/pull/4155) | feat(ui): confirm before enabling PROXY protocol in global settings | 2026-11-08 | open |
+| [bunkerity/bunkerweb#4155](https://github.com/bunkerity/bunkerweb/pull/4155) | feat(ui): confirm before enabling PROXY protocol in global settings | 2026-11-08 | 2026-12-04 |
 | [tursodatabase/turso#11593](https://github.com/tursodatabase/turso/pull/11593) | core/translate: leave IF NOT EXISTS out of a virtual table's stored SQL | 2026-11-08 | open |
 | [lidge-jun/opencodex#8327](https://github.com/lidge-jun/opencodex/pull/8327) | fix(oauth): stop killing blocked Claude Keychain reads | 2026-11-08 | 2026-11-09 |
 | [bunkerity/bunkerweb#4153](https://github.com/bunkerity/bunkerweb/pull/4153) | fix(antibot): don't apply INJECT_HEAD/INJECT_BODY to the challenge page | 2026-11-08 | 2026-11-13 |
@@ -145,7 +147,7 @@ _last synced · 2026-12-04_ · [← back to profile](README.md)
 | [ZhuLinsen/daily_stock_analysis#2368](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2368) | fix: use full English stock analysis prompt templates when REPORT_LANGUAGE=en | 2026-09-29 | 2026-09-30 |
 | [khoj-ai/khoj#1430](https://github.com/khoj-ai/khoj/pull/1430) | Fix crash when chat tool selection falls back to agent's configured tools | 2026-09-23 | open |
 
-### July 2026 · 80 opened · 60 merged
+### July 2026 · 79 opened · 60 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -161,7 +163,6 @@ _last synced · 2026-12-04_ · [← back to profile](README.md)
 | [langprobe/langprobe#56](https://github.com/langprobe/langprobe/pull/56) | docs(specs): editions-separation design — core / enterprise / cloud (#36) | 2026-07-26 | open |
 | [langprobe/langprobe#55](https://github.com/langprobe/langprobe/pull/55) | v2: full-site QA + LangSmith parity + UX pass | 2026-07-26 | 2026-07-26 |
 | [affaan-m/ECC#2577](https://github.com/affaan-m/ECC/pull/2577) | fix(resolve-ecc-root): require ECC skills, not just scripts, before accepting a root (#2544) | 2026-07-25 | 2026-07-26 |
-| [LibreChat-AI/LibreChat#14415](https://github.com/LibreChat-AI/LibreChat/pull/14415) | 📧 fix: Add .msg (application/vnd.ms-outlook) Support to File Upload | 2026-07-23 | open |
 | [duckdb/duckdb#23946](https://github.com/duckdb/duckdb/pull/23946) | Match secret SCOPE only on URI component boundaries | 2026-07-19 | open |
 | [vectordotdev/vector#25895](https://github.com/vectordotdev/vector/pull/25895) | fix(file source): don't warn about empty files too small to fingerprint | 2026-07-19 | draft |
 | [beekeeper-studio/beekeeper-studio#4511](https://github.com/beekeeper-studio/beekeeper-studio/pull/4511) | Fix MongoDB Decimal128 rendering as raw bytes in table/JSON view | 2026-07-19 | open |
@@ -351,6 +352,8 @@ _last synced · 2026-12-04_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [affaan-m/ECC#4233](https://github.com/affaan-m/ECC/pull/4233) | fix(hooks): let MCP calls through when the workspace probe is skipped | 2026-12-05 |
+| [HKUDS/DeepTutor#3246](https://github.com/HKUDS/DeepTutor/pull/3246) | fix(web): keep My Agents selection in custom workspaces | 2026-12-04 |
 | [HKUDS/DeepTutor#3243](https://github.com/HKUDS/DeepTutor/pull/3243) | fix(desktop): ship the Linux deb with root-owned, non-writable files | 2026-12-04 |
 | [affaan-m/ECC#4221](https://github.com/affaan-m/ECC/pull/4221) | fix(skill-stocktake): pass the scan inventory to jq on stdin, not argv | 2026-12-03 |
 | [apache/superset#46872](https://github.com/apache/superset/pull/46872) | fix(dashboard): pin label colors when the stored map is missing rendered labels | 2026-12-03 |
@@ -366,7 +369,6 @@ _last synced · 2026-12-04_ · [← back to profile](README.md)
 | [anomalyco/opencode#66913](https://github.com/anomalyco/opencode/pull/66913) | fix(core): bound the wait for a background compaction summary | 2026-11-28 |
 | [anomalyco/opencode#66903](https://github.com/anomalyco/opencode/pull/66903) | fix(desktop): mirror expired cookie deletions to the partner store | 2026-11-28 |
 | [anomalyco/opencode#66810](https://github.com/anomalyco/opencode/pull/66810) | fix(app): polyfill URL.parse for Safari before 18 | 2026-11-27 |
-| [keycloak/keycloak#55501](https://github.com/keycloak/keycloak/pull/55501) | Keep custom HTTPS truststore type when a PEM server certificate is configured | 2026-11-25 |
 | [ionic-team/ionic-framework#31814](https://github.com/ionic-team/ionic-framework/pull/31814) | fix(angular): set tabs outlet before emitting ionTabsWillChange | 2026-11-24 |
 | [affaan-m/ECC#4097](https://github.com/affaan-m/ECC/pull/4097) | fix(antigravity): match current file tool names and Path argument in hooks | 2026-11-22 |
 | [marktext/marktext#6108](https://github.com/marktext/marktext/pull/6108) | fix: #6101 center unaligned table headers in the editor | 2026-11-21 |
@@ -385,7 +387,6 @@ _last synced · 2026-12-04_ · [← back to profile](README.md)
 | [davila7/claude-code-templates#1507](https://github.com/davila7/claude-code-templates/pull/1507) | fix(skills): rag-qdrant uses query_points instead of the removed search API | 2026-11-10 |
 | [go-gitea/gitea#40301](https://github.com/go-gitea/gitea/pull/40301) | enhance(api): expose label exclusive order | 2026-11-10 |
 | [tursodatabase/turso#11600](https://github.com/tursodatabase/turso/pull/11600) | tursopg: test that a cast to uuid parses the text | 2026-11-08 |
-| [bunkerity/bunkerweb#4155](https://github.com/bunkerity/bunkerweb/pull/4155) | feat(ui): confirm before enabling PROXY protocol in global settings | 2026-11-08 |
 | [tursodatabase/turso#11593](https://github.com/tursodatabase/turso/pull/11593) | core/translate: leave IF NOT EXISTS out of a virtual table's stored SQL | 2026-11-08 |
 | [eosphoros-ai/DB-GPT#3364](https://github.com/eosphoros-ai/DB-GPT/pull/3364) | fix(datasource): reflect table metadata lazily in RDBMSConnector | 2026-11-06 |
 | [mochajs/mocha#6472](https://github.com/mochajs/mocha/pull/6472) | fix: resolve relative paths in unloadFile against cwd | 2026-11-06 |
@@ -409,7 +410,6 @@ _last synced · 2026-12-04_ · [← back to profile](README.md)
 | [excalidraw/excalidraw#11764](https://github.com/excalidraw/excalidraw/pull/11764) | fix(packages/excalidraw): guard missing FontFace.unicodeRange in svg export | 2026-07-26 |
 | [Comfy-Org/ComfyUI#15093](https://github.com/Comfy-Org/ComfyUI/pull/15093) | Fix OFT/BOFT constraint scaling when loading lycoris models | 2026-07-26 |
 | [langprobe/langprobe#56](https://github.com/langprobe/langprobe/pull/56) | docs(specs): editions-separation design — core / enterprise / cloud (#36) | 2026-07-26 |
-| [LibreChat-AI/LibreChat#14415](https://github.com/LibreChat-AI/LibreChat/pull/14415) | 📧 fix: Add .msg (application/vnd.ms-outlook) Support to File Upload | 2026-07-23 |
 | [duckdb/duckdb#23946](https://github.com/duckdb/duckdb/pull/23946) | Match secret SCOPE only on URI component boundaries | 2026-07-19 |
 | [vectordotdev/vector#25895](https://github.com/vectordotdev/vector/pull/25895) | fix(file source): don't warn about empty files too small to fingerprint | 2026-07-19 |
 | [beekeeper-studio/beekeeper-studio#4511](https://github.com/beekeeper-studio/beekeeper-studio/pull/4511) | Fix MongoDB Decimal128 rendering as raw bytes in table/JSON view | 2026-07-19 |
