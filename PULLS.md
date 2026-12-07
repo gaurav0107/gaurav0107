@@ -1,15 +1,16 @@
 # Pull requests
 
-_last synced · 2026-12-06_ · [← back to profile](README.md)
+_last synced · 2026-12-07_ · [← back to profile](README.md)
 
-**209** merged · **92** open
+**210** merged · **92** open
 
 ## By month opened
 
-### December 2026 · 11 opened · 2 merged
+### December 2026 · 12 opened · 2 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 | open |
 | [affaan-m/ECC#4233](https://github.com/affaan-m/ECC/pull/4233) | fix(hooks): let MCP calls through when the workspace probe is skipped | 2026-12-05 | open |
 | [HKUDS/DeepTutor#3246](https://github.com/HKUDS/DeepTutor/pull/3246) | fix(web): keep My Agents selection in custom workspaces | 2026-12-04 | open |
 | [HKUDS/DeepTutor#3243](https://github.com/HKUDS/DeepTutor/pull/3243) | fix(desktop): ship the Linux deb with root-owned, non-writable files | 2026-12-04 | open |
@@ -22,7 +23,7 @@ _last synced · 2026-12-06_ · [← back to profile](README.md)
 | [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
 
-### November 2026 · 77 opened · 42 merged
+### November 2026 · 77 opened · 43 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -49,7 +50,7 @@ _last synced · 2026-12-06_ · [← back to profile](README.md)
 | [affaan-m/ECC#4097](https://github.com/affaan-m/ECC/pull/4097) | fix(antigravity): match current file tool names and Path argument in hooks | 2026-11-22 | open |
 | [HKUDS/DeepTutor#2870](https://github.com/HKUDS/DeepTutor/pull/2870) | fix(rag): keep figure captions out of the chunk metadata budget | 2026-11-22 | 2026-11-30 |
 | [marktext/marktext#6108](https://github.com/marktext/marktext/pull/6108) | fix: #6101 center unaligned table headers in the editor | 2026-11-21 | open |
-| [cheaper-inference/OmniRoute#20828](https://github.com/cheaper-inference/OmniRoute/pull/20828) | fix(build): keep the image optimizer from creating a disk cache in the install tree | 2026-11-20 | open |
+| [cheaper-inference/OmniRoute#20828](https://github.com/cheaper-inference/OmniRoute/pull/20828) | fix(build): keep the image optimizer from creating a disk cache in the install tree | 2026-11-20 | 2026-12-07 |
 | [lidge-jun/opencodex#9021](https://github.com/lidge-jun/opencodex/pull/9021) | fix(combos): hop past a provider 413, keep proxy-owned 413s terminal (#9017) | 2026-11-20 | 2026-11-21 |
 | [gaurav0107/superhuman#39](https://github.com/gaurav0107/superhuman/pull/39) | feat: honor no-AI contribution policies; lowercase PR footer brand | 2026-11-20 | open |
 | [affaan-m/ECC#4039](https://github.com/affaan-m/ECC/pull/4039) | fix(hooks): create command logs owner-only and rotate them | 2026-11-19 | 2026-11-19 |
@@ -352,6 +353,7 @@ _last synced · 2026-12-06_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 |
 | [affaan-m/ECC#4233](https://github.com/affaan-m/ECC/pull/4233) | fix(hooks): let MCP calls through when the workspace probe is skipped | 2026-12-05 |
 | [HKUDS/DeepTutor#3246](https://github.com/HKUDS/DeepTutor/pull/3246) | fix(web): keep My Agents selection in custom workspaces | 2026-12-04 |
 | [HKUDS/DeepTutor#3243](https://github.com/HKUDS/DeepTutor/pull/3243) | fix(desktop): ship the Linux deb with root-owned, non-writable files | 2026-12-04 |
@@ -372,7 +374,6 @@ _last synced · 2026-12-06_ · [← back to profile](README.md)
 | [ionic-team/ionic-framework#31814](https://github.com/ionic-team/ionic-framework/pull/31814) | fix(angular): set tabs outlet before emitting ionTabsWillChange | 2026-11-24 |
 | [affaan-m/ECC#4097](https://github.com/affaan-m/ECC/pull/4097) | fix(antigravity): match current file tool names and Path argument in hooks | 2026-11-22 |
 | [marktext/marktext#6108](https://github.com/marktext/marktext/pull/6108) | fix: #6101 center unaligned table headers in the editor | 2026-11-21 |
-| [cheaper-inference/OmniRoute#20828](https://github.com/cheaper-inference/OmniRoute/pull/20828) | fix(build): keep the image optimizer from creating a disk cache in the install tree | 2026-11-20 |
 | [gaurav0107/superhuman#39](https://github.com/gaurav0107/superhuman/pull/39) | feat: honor no-AI contribution policies; lowercase PR footer brand | 2026-11-20 |
 | [davila7/claude-code-templates#1612](https://github.com/davila7/claude-code-templates/pull/1612) | fix(mods): jev-model-router hooks agent.spawn only when routeSubagentModel is on | 2026-11-18 |
 | [Significant-Gravitas/AutoGPT#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's library, not the admin's | 2026-11-17 |
