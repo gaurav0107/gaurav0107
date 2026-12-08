@@ -1,19 +1,22 @@
 # Pull requests
 
-_last synced · 2026-12-07_ · [← back to profile](README.md)
+_last synced · 2026-12-08_ · [← back to profile](README.md)
 
-**210** merged · **92** open
+**213** merged · **92** open
 
 ## By month opened
 
-### December 2026 · 12 opened · 2 merged
+### December 2026 · 15 opened · 5 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 | open |
+| [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 | draft |
+| [HKUDS/DeepTutor#3347](https://github.com/HKUDS/DeepTutor/pull/3347) | fix(mastery): comment on a graded answer before posing the next question | 2026-12-07 | 2026-12-08 |
 | [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 | open |
 | [affaan-m/ECC#4233](https://github.com/affaan-m/ECC/pull/4233) | fix(hooks): let MCP calls through when the workspace probe is skipped | 2026-12-05 | open |
-| [HKUDS/DeepTutor#3246](https://github.com/HKUDS/DeepTutor/pull/3246) | fix(web): keep My Agents selection in custom workspaces | 2026-12-04 | open |
-| [HKUDS/DeepTutor#3243](https://github.com/HKUDS/DeepTutor/pull/3243) | fix(desktop): ship the Linux deb with root-owned, non-writable files | 2026-12-04 | open |
+| [HKUDS/DeepTutor#3246](https://github.com/HKUDS/DeepTutor/pull/3246) | fix(web): keep My Agents selection in custom workspaces | 2026-12-04 | 2026-12-07 |
+| [HKUDS/DeepTutor#3243](https://github.com/HKUDS/DeepTutor/pull/3243) | fix(desktop): ship the Linux deb with root-owned, non-writable files | 2026-12-04 | 2026-12-07 |
 | [affaan-m/ECC#4221](https://github.com/affaan-m/ECC/pull/4221) | fix(skill-stocktake): pass the scan inventory to jq on stdin, not argv | 2026-12-03 | open |
 | [apache/superset#46872](https://github.com/apache/superset/pull/46872) | fix(dashboard): pin label colors when the stored map is missing rendered labels | 2026-12-03 | open |
 | [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 | open |
@@ -353,10 +356,10 @@ _last synced · 2026-12-07_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 |
+| [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 |
 | [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 |
 | [affaan-m/ECC#4233](https://github.com/affaan-m/ECC/pull/4233) | fix(hooks): let MCP calls through when the workspace probe is skipped | 2026-12-05 |
-| [HKUDS/DeepTutor#3246](https://github.com/HKUDS/DeepTutor/pull/3246) | fix(web): keep My Agents selection in custom workspaces | 2026-12-04 |
-| [HKUDS/DeepTutor#3243](https://github.com/HKUDS/DeepTutor/pull/3243) | fix(desktop): ship the Linux deb with root-owned, non-writable files | 2026-12-04 |
 | [affaan-m/ECC#4221](https://github.com/affaan-m/ECC/pull/4221) | fix(skill-stocktake): pass the scan inventory to jq on stdin, not argv | 2026-12-03 |
 | [apache/superset#46872](https://github.com/apache/superset/pull/46872) | fix(dashboard): pin label colors when the stored map is missing rendered labels | 2026-12-03 |
 | [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 |
