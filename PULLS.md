@@ -1,15 +1,16 @@
 # Pull requests
 
-_last synced · 2026-12-08_ · [← back to profile](README.md)
+_last synced · 2026-12-09_ · [← back to profile](README.md)
 
 **213** merged · **92** open
 
 ## By month opened
 
-### December 2026 · 15 opened · 5 merged
+### December 2026 · 16 opened · 5 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 | draft |
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 | open |
 | [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 | draft |
 | [HKUDS/DeepTutor#3347](https://github.com/HKUDS/DeepTutor/pull/3347) | fix(mastery): comment on a graded answer before posing the next question | 2026-12-07 | 2026-12-08 |
@@ -235,7 +236,7 @@ _last synced · 2026-12-08_ · [← back to profile](README.md)
 | [langprobe/langprobe#18](https://github.com/langprobe/langprobe/pull/18) | feat(web): v4 design system — Plus Jakarta Sans + dc.html tokens | 2026-07-01 | 2026-07-01 |
 | [affaan-m/ECC#2413](https://github.com/affaan-m/ECC/pull/2413) | feat(session-start): make instinct injection count and confidence threshold configurable | 2026-07-01 | 2026-07-04 |
 
-### June 2026 · 60 opened · 48 merged
+### June 2026 · 59 opened · 48 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -253,7 +254,6 @@ _last synced · 2026-12-08_ · [← back to profile](README.md)
 | [affaan-m/ECC#2386](https://github.com/affaan-m/ECC/pull/2386) | fix(clv2): archive observations only after successful analysis in observer-loop | 2026-06-28 | 2026-06-30 |
 | [Lightning-AI/pytorch-lightning#21791](https://github.com/Lightning-AI/pytorch-lightning/pull/21791) | feat: add dtype option to LightningModule.load_from_checkpoint | 2026-06-28 | open |
 | [lima-vm/lima#5165](https://github.com/lima-vm/lima/pull/5165) | shell: clean up stale ssh.sock on --reconnect when the master is already dead | 2026-06-28 | 2026-07-02 |
-| [mochajs/mocha#6120](https://github.com/mochajs/mocha/pull/6120) | feat: print each error within AggregateErrors | 2026-06-28 | open |
 | [gaurav0107/superhuman#12](https://github.com/gaurav0107/superhuman/pull/12) | Add Codex plugin configuration | 2026-06-28 | 2026-06-28 |
 | [affaan-m/ECC#2374](https://github.com/affaan-m/ECC/pull/2374) | test(clv2): add coverage for instinct-cli prune, projects ops, promote dry-run, normalize-url | 2026-06-28 | 2026-06-30 |
 | [affaan-m/ECC#2373](https://github.com/affaan-m/ECC/pull/2373) | fix(clv2): surface SIGALRM timeout drops in observe.sh | 2026-06-27 | 2026-06-30 |
@@ -356,6 +356,7 @@ _last synced · 2026-12-08_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 |
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 |
 | [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 |
 | [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 |
@@ -432,7 +433,6 @@ _last synced · 2026-12-08_ · [← back to profile](README.md)
 | [keycloak/keycloak#50429](https://github.com/keycloak/keycloak/pull/50429) | Honor explicit username mapper over email-as-username during first-broker-login | 2026-06-29 |
 | [FlowiseAI/Flowise#6579](https://github.com/FlowiseAI/Flowise/pull/6579) | feat(milvus): make distance metric type configurable | 2026-06-29 |
 | [Lightning-AI/pytorch-lightning#21791](https://github.com/Lightning-AI/pytorch-lightning/pull/21791) | feat: add dtype option to LightningModule.load_from_checkpoint | 2026-06-28 |
-| [mochajs/mocha#6120](https://github.com/mochajs/mocha/pull/6120) | feat: print each error within AggregateErrors | 2026-06-28 |
 | [mitmproxy/mitmproxy#8293](https://github.com/mitmproxy/mitmproxy/pull/8293) | scripts: fix crash when loading addon scripts that define a dataclass | 2026-06-27 |
 | [mitmproxy/mitmproxy#8280](https://github.com/mitmproxy/mitmproxy/pull/8280) | feat: add termlog_colors option to force/disable color output | 2026-06-10 |
 | [pingcap/tidb#69006](https://github.com/pingcap/tidb/pull/69006) | executor, planner: push down table_id/index_id filters for tiflash_indexes (#68821) | 2026-06-06 |
