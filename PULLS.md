@@ -1,15 +1,17 @@
 # Pull requests
 
-_last synced · 2026-12-09_ · [← back to profile](README.md)
+_last synced · 2026-12-10_ · [← back to profile](README.md)
 
 **213** merged · **92** open
 
 ## By month opened
 
-### December 2026 · 16 opened · 5 merged
+### December 2026 · 18 opened · 5 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 | open |
+| [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 | open |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 | draft |
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 | open |
 | [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 | draft |
@@ -152,7 +154,7 @@ _last synced · 2026-12-09_ · [← back to profile](README.md)
 | [ZhuLinsen/daily_stock_analysis#2368](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2368) | fix: use full English stock analysis prompt templates when REPORT_LANGUAGE=en | 2026-09-29 | 2026-09-30 |
 | [khoj-ai/khoj#1430](https://github.com/khoj-ai/khoj/pull/1430) | Fix crash when chat tool selection falls back to agent's configured tools | 2026-09-23 | open |
 
-### July 2026 · 79 opened · 60 merged
+### July 2026 · 77 opened · 60 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -168,7 +170,6 @@ _last synced · 2026-12-09_ · [← back to profile](README.md)
 | [langprobe/langprobe#56](https://github.com/langprobe/langprobe/pull/56) | docs(specs): editions-separation design — core / enterprise / cloud (#36) | 2026-07-26 | open |
 | [langprobe/langprobe#55](https://github.com/langprobe/langprobe/pull/55) | v2: full-site QA + LangSmith parity + UX pass | 2026-07-26 | 2026-07-26 |
 | [affaan-m/ECC#2577](https://github.com/affaan-m/ECC/pull/2577) | fix(resolve-ecc-root): require ECC skills, not just scripts, before accepting a root (#2544) | 2026-07-25 | 2026-07-26 |
-| [duckdb/duckdb#23946](https://github.com/duckdb/duckdb/pull/23946) | Match secret SCOPE only on URI component boundaries | 2026-07-19 | open |
 | [vectordotdev/vector#25895](https://github.com/vectordotdev/vector/pull/25895) | fix(file source): don't warn about empty files too small to fingerprint | 2026-07-19 | draft |
 | [beekeeper-studio/beekeeper-studio#4511](https://github.com/beekeeper-studio/beekeeper-studio/pull/4511) | Fix MongoDB Decimal128 rendering as raw bytes in table/JSON view | 2026-07-19 | open |
 | [apache/superset#42220](https://github.com/apache/superset/pull/42220) | fix(select): exclude null-valued options from "Select all" count | 2026-07-19 | 2026-07-28 |
@@ -177,7 +178,6 @@ _last synced · 2026-12-09_ · [← back to profile](README.md)
 | [mitmproxy/mitmproxy#8326](https://github.com/mitmproxy/mitmproxy/pull/8326) | proxy: bracket IPv6 literals in upstream CONNECT authority | 2026-07-16 | 2026-07-17 |
 | [go-gitea/gitea#38479](https://github.com/go-gitea/gitea/pull/38479) | fix(packages): serve noarch Alpine index for any requested architecture | 2026-07-16 | 2026-07-16 |
 | [skylot/jadx#2918](https://github.com/skylot/jadx/pull/2918) | fix(core): restore enum initialized with external SGET field (#2618) | 2026-07-15 | open |
-| [meilisearch/meilisearch#6521](https://github.com/meilisearch/meilisearch/pull/6521) | Prune cancelled waiters from the search queue | 2026-07-15 | open |
 | [ClickHouse/ClickHouse#110618](https://github.com/ClickHouse/ClickHouse/pull/110618) | Parsers: make normalizedQueryHash fold signs in literal lists like normalizeQuery | 2026-07-15 | draft |
 | [reflex-dev/reflex#6776](https://github.com/reflex-dev/reflex/pull/6776) | fix(init): declare RadixThemesPlugin in default rxconfig template | 2026-07-15 | 2026-08-07 |
 | [unslothai/unsloth#7156](https://github.com/unslothai/unsloth/pull/7156) | Studio: add option to disable the in-memory API monitor | 2026-07-15 | 2026-07-28 |
@@ -356,6 +356,8 @@ _last synced · 2026-12-09_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 |
+| [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 |
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 |
 | [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 |
@@ -415,11 +417,9 @@ _last synced · 2026-12-09_ · [← back to profile](README.md)
 | [excalidraw/excalidraw#11764](https://github.com/excalidraw/excalidraw/pull/11764) | fix(packages/excalidraw): guard missing FontFace.unicodeRange in svg export | 2026-07-26 |
 | [Comfy-Org/ComfyUI#15093](https://github.com/Comfy-Org/ComfyUI/pull/15093) | Fix OFT/BOFT constraint scaling when loading lycoris models | 2026-07-26 |
 | [langprobe/langprobe#56](https://github.com/langprobe/langprobe/pull/56) | docs(specs): editions-separation design — core / enterprise / cloud (#36) | 2026-07-26 |
-| [duckdb/duckdb#23946](https://github.com/duckdb/duckdb/pull/23946) | Match secret SCOPE only on URI component boundaries | 2026-07-19 |
 | [vectordotdev/vector#25895](https://github.com/vectordotdev/vector/pull/25895) | fix(file source): don't warn about empty files too small to fingerprint | 2026-07-19 |
 | [beekeeper-studio/beekeeper-studio#4511](https://github.com/beekeeper-studio/beekeeper-studio/pull/4511) | Fix MongoDB Decimal128 rendering as raw bytes in table/JSON view | 2026-07-19 |
 | [skylot/jadx#2918](https://github.com/skylot/jadx/pull/2918) | fix(core): restore enum initialized with external SGET field (#2618) | 2026-07-15 |
-| [meilisearch/meilisearch#6521](https://github.com/meilisearch/meilisearch/pull/6521) | Prune cancelled waiters from the search queue | 2026-07-15 |
 | [ClickHouse/ClickHouse#110618](https://github.com/ClickHouse/ClickHouse/pull/110618) | Parsers: make normalizedQueryHash fold signs in literal lists like normalizeQuery | 2026-07-15 |
 | [better-auth/better-auth#10383](https://github.com/better-auth/better-auth/pull/10383) | fix(session): use authoritative session reads in token and delete-account routes | 2026-07-13 |
 | [agno-agi/agno#8796](https://github.com/agno-agi/agno/pull/8796) | fix: sandbox CsvTools.query_csv_file to block DuckDB file access outside csvs | 2026-07-07 |
