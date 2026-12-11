@@ -1,8 +1,8 @@
 # Pull requests
 
-_last synced · 2026-12-10_ · [← back to profile](README.md)
+_last synced · 2026-12-11_ · [← back to profile](README.md)
 
-**213** merged · **92** open
+**213** merged · **91** open
 
 ## By month opened
 
@@ -29,12 +29,11 @@ _last synced · 2026-12-10_ · [← back to profile](README.md)
 | [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
 
-### November 2026 · 77 opened · 43 merged
+### November 2026 · 76 opened · 43 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
 | [flutter/flutter#197593](https://github.com/flutter/flutter/pull/197593) | [flutter_tools] Don't crash the debug adapter on malformed UTF-8 in stdout | 2026-11-30 | draft |
-| [clash-verge-rev/clash-verge-rev#8772](https://github.com/clash-verge-rev/clash-verge-rev/pull/8772) | fix(proxies): let newer core health checks replace cached manual delays | 2026-11-30 | open |
 | [ClickHouse/ClickHouse#135558](https://github.com/ClickHouse/ClickHouse/pull/135558) | Fix IN subqueries of a Merge row policy in a read shipped as a serialized query plan | 2026-11-30 | open |
 | [ClickHouse/ClickHouse#135508](https://github.com/ClickHouse/ClickHouse/pull/135508) | Accept wide integer offset and length in arraySlice on QBit | 2026-11-29 | 2026-11-30 |
 | [ClickHouse/ClickHouse#135499](https://github.com/ClickHouse/ClickHouse/pull/135499) | Reject SYSTEM queries with an incomplete FROM clause | 2026-11-29 | 2026-12-01 |
@@ -370,7 +369,6 @@ _last synced · 2026-12-10_ · [← back to profile](README.md)
 | [ClickHouse/ClickHouse#135968](https://github.com/ClickHouse/ClickHouse/pull/135968) | Allow CAST from 128-bit and 256-bit integers to Decimal | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 |
 | [flutter/flutter#197593](https://github.com/flutter/flutter/pull/197593) | [flutter_tools] Don't crash the debug adapter on malformed UTF-8 in stdout | 2026-11-30 |
-| [clash-verge-rev/clash-verge-rev#8772](https://github.com/clash-verge-rev/clash-verge-rev/pull/8772) | fix(proxies): let newer core health checks replace cached manual delays | 2026-11-30 |
 | [ClickHouse/ClickHouse#135558](https://github.com/ClickHouse/ClickHouse/pull/135558) | Fix IN subqueries of a Merge row policy in a read shipped as a serialized query plan | 2026-11-30 |
 | [cheaper-inference/OmniRoute#21525](https://github.com/cheaper-inference/OmniRoute/pull/21525) | fix(resilience): say the queue-budget 503 is local and how to clear it | 2026-11-28 |
 | [rtk-ai/rtk#5331](https://github.com/rtk-ai/rtk/pull/5331) | fix(git): print git show's bytes for a ref, tag or tree that is not a commit | 2026-11-28 |
