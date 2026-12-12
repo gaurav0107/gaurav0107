@@ -48,12 +48,12 @@ hand-holding.
 ## Open-source contributions
 
 <!-- OSS:START -->
-_last synced · 2026-12-11_
+_last synced · 2026-12-12_
 
 ```
 ┌─ impact ──────────────────────────────────────────────────────────────┐
 │ 131 merged  ·  39 open  ·  3.0M⭐ reached
-│ ▅ ▂    ▂▅ ▅▅ █  ▅▅▂██▅▅▂ ▅▂▂    prs over last 30 days
+│  ▂    ▂▅ ▅▅ █  ▅▅▂██▅▅▂ ▅▂▂     prs over last 30 days
 └───────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -74,7 +74,7 @@ _last synced · 2026-12-11_
 | [apache/superset](https://github.com/apache/superset) | 75k | [#46810](https://github.com/apache/superset/pull/46810) [#42489](https://github.com/apache/superset/pull/42489) [#42220](https://github.com/apache/superset/pull/42220) | [#46872](https://github.com/apache/superset/pull/46872) | fix(dashboard): pin label colors when the stored map is missing ren... |
 | [mem0ai/mem0](https://github.com/mem0ai/mem0) | 70k | [#5202](https://github.com/mem0ai/mem0/pull/5202) | — | fix(vector_stores): pass namespace as top-level kwarg to UpstashVec... |
 | [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | 67k | [#6500](https://github.com/2dust/v2rayNG/pull/6500) | — | fix(sub): show proxy chain members for v2rayN subscription imports |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 66k | [#3347](https://github.com/HKUDS/DeepTutor/pull/3347) [#3246](https://github.com/HKUDS/DeepTutor/pull/3246) [#3243](https://github.com/HKUDS/DeepTutor/pull/3243) [#3152](https://github.com/HKUDS/DeepTutor/pull/3152) [#2934](https://github.com/HKUDS/DeepTutor/pull/2934) [#2870](https://github.com/HKUDS/DeepTutor/pull/2870) [#2644](https://github.com/HKUDS/DeepTutor/pull/2644) | [#3394](https://github.com/HKUDS/DeepTutor/pull/3394) [#3365](https://github.com/HKUDS/DeepTutor/pull/3365) [#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(mastery): fold an oversized oldest exchange instead of retrying it |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 67k | [#3347](https://github.com/HKUDS/DeepTutor/pull/3347) [#3246](https://github.com/HKUDS/DeepTutor/pull/3246) [#3243](https://github.com/HKUDS/DeepTutor/pull/3243) [#3152](https://github.com/HKUDS/DeepTutor/pull/3152) [#2934](https://github.com/HKUDS/DeepTutor/pull/2934) [#2870](https://github.com/HKUDS/DeepTutor/pull/2870) [#2644](https://github.com/HKUDS/DeepTutor/pull/2644) | [#3394](https://github.com/HKUDS/DeepTutor/pull/3394) [#3365](https://github.com/HKUDS/DeepTutor/pull/3365) [#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(mastery): fold an oversized oldest exchange instead of retrying it |
 | [starship/starship](https://github.com/starship/starship) | 61k | [#7497](https://github.com/starship/starship/pull/7497) | [#7495](https://github.com/starship/starship/pull/7495) | docs(preset): add Void Linux symbol to catppuccin-powerline |
 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | 59k | [#40306](https://github.com/go-gitea/gitea/pull/40306) [#40299](https://github.com/go-gitea/gitea/pull/40299) [#40153](https://github.com/go-gitea/gitea/pull/40153) [#38479](https://github.com/go-gitea/gitea/pull/38479) | [#40301](https://github.com/go-gitea/gitea/pull/40301) [#40139](https://github.com/go-gitea/gitea/pull/40139) | fix(packages): rebuild repository index after removing a package |
 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | 57k | [#13239](https://github.com/aaif-goose/goose/pull/13239) | — | fix(litellm): use supports_vision from /model/info |
@@ -102,7 +102,7 @@ _last synced · 2026-12-11_
 | [lima-vm/lima](https://github.com/lima-vm/lima) | 22k | [#5165](https://github.com/lima-vm/lima/pull/5165) [#5090](https://github.com/lima-vm/lima/pull/5090) | — | shell: clean up stale ssh.sock on --reconnect when the master is al... |
 | [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 21k | [#5815](https://github.com/pydantic/pydantic-ai/pull/5815) [#5681](https://github.com/pydantic/pydantic-ai/pull/5681) | — | Auto-enable Anthropic Files API beta when messages contain Uploaded... |
 | [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | 20k | [#3357](https://github.com/eosphoros-ai/DB-GPT/pull/3357) | [#3376](https://github.com/eosphoros-ai/DB-GPT/pull/3376) [#3375](https://github.com/eosphoros-ai/DB-GPT/pull/3375) [#3374](https://github.com/eosphoros-ai/DB-GPT/pull/3374) [#3364](https://github.com/eosphoros-ai/DB-GPT/pull/3364) [#3362](https://github.com/eosphoros-ai/DB-GPT/pull/3362) | fix(agent): keep same-named resources in ResourcePack |
-| [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | 18k | [#9071](https://github.com/lidge-jun/opencodex/pull/9071) [#9021](https://github.com/lidge-jun/opencodex/pull/9021) [#8327](https://github.com/lidge-jun/opencodex/pull/8327) | — | fix(opencode): write the loopback placeholder key for the keyless l... |
+| [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) | 19k | [#9071](https://github.com/lidge-jun/opencodex/pull/9071) [#9021](https://github.com/lidge-jun/opencodex/pull/9021) [#8327](https://github.com/lidge-jun/opencodex/pull/8327) | — | fix(opencode): write the loopback placeholder key for the keyless l... |
 | [langchain4j/langchain4j](https://github.com/langchain4j/langchain4j) | 13k | [#5272](https://github.com/langchain4j/langchain4j/pull/5272) | — | Skills: add DefaultFileSystemSkill.toBuilder() and round-trip tools... |
 | [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb) | 11k | [#4155](https://github.com/bunkerity/bunkerweb/pull/4155) [#4153](https://github.com/bunkerity/bunkerweb/pull/4153) | — | feat(ui): confirm before enabling PROXY protocol in global settings |
 
