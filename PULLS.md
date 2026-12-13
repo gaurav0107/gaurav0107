@@ -1,15 +1,16 @@
 # Pull requests
 
-_last synced · 2026-12-12_ · [← back to profile](README.md)
+_last synced · 2026-12-13_ · [← back to profile](README.md)
 
-**213** merged · **91** open
+**214** merged · **91** open
 
 ## By month opened
 
-### December 2026 · 18 opened · 5 merged
+### December 2026 · 19 opened · 6 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [remotion-dev/remotion#14023](https://github.com/remotion-dev/remotion/pull/14023) | @remotion/media: Remove single-use getEstimatedDurationOfFrame() from the keyframe bank | 2026-12-13 | open |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 | open |
 | [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 | open |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 | draft |
@@ -21,7 +22,7 @@ _last synced · 2026-12-12_ · [← back to profile](README.md)
 | [HKUDS/DeepTutor#3246](https://github.com/HKUDS/DeepTutor/pull/3246) | fix(web): keep My Agents selection in custom workspaces | 2026-12-04 | 2026-12-07 |
 | [HKUDS/DeepTutor#3243](https://github.com/HKUDS/DeepTutor/pull/3243) | fix(desktop): ship the Linux deb with root-owned, non-writable files | 2026-12-04 | 2026-12-07 |
 | [affaan-m/ECC#4221](https://github.com/affaan-m/ECC/pull/4221) | fix(skill-stocktake): pass the scan inventory to jq on stdin, not argv | 2026-12-03 | open |
-| [apache/superset#46872](https://github.com/apache/superset/pull/46872) | fix(dashboard): pin label colors when the stored map is missing rendered labels | 2026-12-03 | open |
+| [apache/superset#46872](https://github.com/apache/superset/pull/46872) | fix(dashboard): pin label colors when the stored map is missing rendered labels | 2026-12-03 | 2026-12-12 |
 | [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 | open |
 | [HKUDS/DeepTutor#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(rag): keep PageIndex page images out of tool-message text | 2026-12-02 | open |
 | [apache/superset#46810](https://github.com/apache/superset/pull/46810) | fix(cache): warm charts with dashboard native time grain and column defaults | 2026-12-02 | 2026-12-03 |
@@ -355,6 +356,7 @@ _last synced · 2026-12-12_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [remotion-dev/remotion#14023](https://github.com/remotion-dev/remotion/pull/14023) | @remotion/media: Remove single-use getEstimatedDurationOfFrame() from the keyframe bank | 2026-12-13 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 |
 | [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 |
@@ -363,7 +365,6 @@ _last synced · 2026-12-12_ · [← back to profile](README.md)
 | [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 |
 | [affaan-m/ECC#4233](https://github.com/affaan-m/ECC/pull/4233) | fix(hooks): let MCP calls through when the workspace probe is skipped | 2026-12-05 |
 | [affaan-m/ECC#4221](https://github.com/affaan-m/ECC/pull/4221) | fix(skill-stocktake): pass the scan inventory to jq on stdin, not argv | 2026-12-03 |
-| [apache/superset#46872](https://github.com/apache/superset/pull/46872) | fix(dashboard): pin label colors when the stored map is missing rendered labels | 2026-12-03 |
 | [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 |
 | [HKUDS/DeepTutor#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(rag): keep PageIndex page images out of tool-message text | 2026-12-02 |
 | [ClickHouse/ClickHouse#135968](https://github.com/ClickHouse/ClickHouse/pull/135968) | Allow CAST from 128-bit and 256-bit integers to Decimal | 2026-12-01 |
