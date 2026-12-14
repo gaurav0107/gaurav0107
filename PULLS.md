@@ -1,16 +1,16 @@
 # Pull requests
 
-_last synced · 2026-12-13_ · [← back to profile](README.md)
+_last synced · 2026-12-14_ · [← back to profile](README.md)
 
-**214** merged · **91** open
+**215** merged · **90** open
 
 ## By month opened
 
-### December 2026 · 19 opened · 6 merged
+### December 2026 · 19 opened · 7 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
-| [remotion-dev/remotion#14023](https://github.com/remotion-dev/remotion/pull/14023) | @remotion/media: Remove single-use getEstimatedDurationOfFrame() from the keyframe bank | 2026-12-13 | open |
+| [remotion-dev/remotion#14023](https://github.com/remotion-dev/remotion/pull/14023) | @remotion/media: Remove single-use getEstimatedDurationOfFrame() from the keyframe bank | 2026-12-13 | 2026-12-14 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 | open |
 | [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 | open |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 | draft |
@@ -356,7 +356,6 @@ _last synced · 2026-12-13_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
-| [remotion-dev/remotion#14023](https://github.com/remotion-dev/remotion/pull/14023) | @remotion/media: Remove single-use getEstimatedDurationOfFrame() from the keyframe bank | 2026-12-13 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 |
 | [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 |
