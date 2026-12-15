@@ -1,12 +1,12 @@
 # Pull requests
 
-_last synced · 2026-12-14_ · [← back to profile](README.md)
+_last synced · 2026-12-15_ · [← back to profile](README.md)
 
-**215** merged · **90** open
+**216** merged · **87** open
 
 ## By month opened
 
-### December 2026 · 19 opened · 7 merged
+### December 2026 · 17 opened · 7 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -18,10 +18,8 @@ _last synced · 2026-12-14_ · [← back to profile](README.md)
 | [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 | draft |
 | [HKUDS/DeepTutor#3347](https://github.com/HKUDS/DeepTutor/pull/3347) | fix(mastery): comment on a graded answer before posing the next question | 2026-12-07 | 2026-12-08 |
 | [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 | open |
-| [affaan-m/ECC#4233](https://github.com/affaan-m/ECC/pull/4233) | fix(hooks): let MCP calls through when the workspace probe is skipped | 2026-12-05 | open |
 | [HKUDS/DeepTutor#3246](https://github.com/HKUDS/DeepTutor/pull/3246) | fix(web): keep My Agents selection in custom workspaces | 2026-12-04 | 2026-12-07 |
 | [HKUDS/DeepTutor#3243](https://github.com/HKUDS/DeepTutor/pull/3243) | fix(desktop): ship the Linux deb with root-owned, non-writable files | 2026-12-04 | 2026-12-07 |
-| [affaan-m/ECC#4221](https://github.com/affaan-m/ECC/pull/4221) | fix(skill-stocktake): pass the scan inventory to jq on stdin, not argv | 2026-12-03 | open |
 | [apache/superset#46872](https://github.com/apache/superset/pull/46872) | fix(dashboard): pin label colors when the stored map is missing rendered labels | 2026-12-03 | 2026-12-12 |
 | [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 | open |
 | [HKUDS/DeepTutor#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(rag): keep PageIndex page images out of tool-message text | 2026-12-02 | open |
@@ -30,7 +28,7 @@ _last synced · 2026-12-14_ · [← back to profile](README.md)
 | [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
 
-### November 2026 · 76 opened · 43 merged
+### November 2026 · 76 opened · 44 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -53,7 +51,7 @@ _last synced · 2026-12-14_ · [← back to profile](README.md)
 | [ionic-team/ionic-framework#31814](https://github.com/ionic-team/ionic-framework/pull/31814) | fix(angular): set tabs outlet before emitting ionTabsWillChange | 2026-11-24 | open |
 | [lidge-jun/opencodex#9071](https://github.com/lidge-jun/opencodex/pull/9071) | fix(opencode): write the loopback placeholder key for the keyless listener | 2026-11-23 | 2026-11-25 |
 | [2dust/v2rayNG#6500](https://github.com/2dust/v2rayNG/pull/6500) | fix(sub): show proxy chain members for v2rayN subscription imports | 2026-11-23 | 2026-11-24 |
-| [affaan-m/ECC#4097](https://github.com/affaan-m/ECC/pull/4097) | fix(antigravity): match current file tool names and Path argument in hooks | 2026-11-22 | open |
+| [affaan-m/ECC#4097](https://github.com/affaan-m/ECC/pull/4097) | fix(antigravity): match current file tool names and Path argument in hooks | 2026-11-22 | 2026-12-15 |
 | [HKUDS/DeepTutor#2870](https://github.com/HKUDS/DeepTutor/pull/2870) | fix(rag): keep figure captions out of the chunk metadata budget | 2026-11-22 | 2026-11-30 |
 | [marktext/marktext#6108](https://github.com/marktext/marktext/pull/6108) | fix: #6101 center unaligned table headers in the editor | 2026-11-21 | open |
 | [cheaper-inference/OmniRoute#20828](https://github.com/cheaper-inference/OmniRoute/pull/20828) | fix(build): keep the image optimizer from creating a disk cache in the install tree | 2026-11-20 | 2026-12-07 |
@@ -362,8 +360,6 @@ _last synced · 2026-12-14_ · [← back to profile](README.md)
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 |
 | [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 |
 | [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 |
-| [affaan-m/ECC#4233](https://github.com/affaan-m/ECC/pull/4233) | fix(hooks): let MCP calls through when the workspace probe is skipped | 2026-12-05 |
-| [affaan-m/ECC#4221](https://github.com/affaan-m/ECC/pull/4221) | fix(skill-stocktake): pass the scan inventory to jq on stdin, not argv | 2026-12-03 |
 | [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 |
 | [HKUDS/DeepTutor#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(rag): keep PageIndex page images out of tool-message text | 2026-12-02 |
 | [ClickHouse/ClickHouse#135968](https://github.com/ClickHouse/ClickHouse/pull/135968) | Allow CAST from 128-bit and 256-bit integers to Decimal | 2026-12-01 |
@@ -376,7 +372,6 @@ _last synced · 2026-12-14_ · [← back to profile](README.md)
 | [anomalyco/opencode#66903](https://github.com/anomalyco/opencode/pull/66903) | fix(desktop): mirror expired cookie deletions to the partner store | 2026-11-28 |
 | [anomalyco/opencode#66810](https://github.com/anomalyco/opencode/pull/66810) | fix(app): polyfill URL.parse for Safari before 18 | 2026-11-27 |
 | [ionic-team/ionic-framework#31814](https://github.com/ionic-team/ionic-framework/pull/31814) | fix(angular): set tabs outlet before emitting ionTabsWillChange | 2026-11-24 |
-| [affaan-m/ECC#4097](https://github.com/affaan-m/ECC/pull/4097) | fix(antigravity): match current file tool names and Path argument in hooks | 2026-11-22 |
 | [marktext/marktext#6108](https://github.com/marktext/marktext/pull/6108) | fix: #6101 center unaligned table headers in the editor | 2026-11-21 |
 | [gaurav0107/superhuman#39](https://github.com/gaurav0107/superhuman/pull/39) | feat: honor no-AI contribution policies; lowercase PR footer brand | 2026-11-20 |
 | [davila7/claude-code-templates#1612](https://github.com/davila7/claude-code-templates/pull/1612) | fix(mods): jev-model-router hooks agent.spawn only when routeSubagentModel is on | 2026-11-18 |
