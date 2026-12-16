@@ -1,15 +1,19 @@
 # Pull requests
 
-_last synced · 2026-12-15_ · [← back to profile](README.md)
+_last synced · 2026-12-16_ · [← back to profile](README.md)
 
-**216** merged · **87** open
+**221** merged · **86** open
 
 ## By month opened
 
-### December 2026 · 17 opened · 7 merged
+### December 2026 · 21 opened · 9 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [cheaper-inference/OmniRoute#23073](https://github.com/cheaper-inference/OmniRoute/pull/23073) | fix(sse): strip obfuscation joiners from native Claude tool arguments | 2026-12-16 | open |
+| [cheaper-inference/OmniRoute#23028](https://github.com/cheaper-inference/OmniRoute/pull/23028) | fix(resilience): opt-in one-sided p2c latency floor for untried connections | 2026-12-16 | open |
+| [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 | draft |
+| [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 | open |
 | [remotion-dev/remotion#14023](https://github.com/remotion-dev/remotion/pull/14023) | @remotion/media: Remove single-use getEstimatedDurationOfFrame() from the keyframe bank | 2026-12-13 | 2026-12-14 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 | open |
 | [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 | open |
@@ -17,18 +21,18 @@ _last synced · 2026-12-15_ · [← back to profile](README.md)
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 | open |
 | [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 | draft |
 | [HKUDS/DeepTutor#3347](https://github.com/HKUDS/DeepTutor/pull/3347) | fix(mastery): comment on a graded answer before posing the next question | 2026-12-07 | 2026-12-08 |
-| [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 | open |
+| [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 | 2026-12-16 |
 | [HKUDS/DeepTutor#3246](https://github.com/HKUDS/DeepTutor/pull/3246) | fix(web): keep My Agents selection in custom workspaces | 2026-12-04 | 2026-12-07 |
 | [HKUDS/DeepTutor#3243](https://github.com/HKUDS/DeepTutor/pull/3243) | fix(desktop): ship the Linux deb with root-owned, non-writable files | 2026-12-04 | 2026-12-07 |
 | [apache/superset#46872](https://github.com/apache/superset/pull/46872) | fix(dashboard): pin label colors when the stored map is missing rendered labels | 2026-12-03 | 2026-12-12 |
 | [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 | open |
 | [HKUDS/DeepTutor#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(rag): keep PageIndex page images out of tool-message text | 2026-12-02 | open |
 | [apache/superset#46810](https://github.com/apache/superset/pull/46810) | fix(cache): warm charts with dashboard native time grain and column defaults | 2026-12-02 | 2026-12-03 |
-| [ClickHouse/ClickHouse#135968](https://github.com/ClickHouse/ClickHouse/pull/135968) | Allow CAST from 128-bit and 256-bit integers to Decimal | 2026-12-01 | open |
+| [ClickHouse/ClickHouse#135968](https://github.com/ClickHouse/ClickHouse/pull/135968) | Allow CAST from 128-bit and 256-bit integers to Decimal | 2026-12-01 | 2026-12-15 |
 | [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
 
-### November 2026 · 76 opened · 44 merged
+### November 2026 · 76 opened · 47 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -36,7 +40,7 @@ _last synced · 2026-12-15_ · [← back to profile](README.md)
 | [ClickHouse/ClickHouse#135558](https://github.com/ClickHouse/ClickHouse/pull/135558) | Fix IN subqueries of a Merge row policy in a read shipped as a serialized query plan | 2026-11-30 | open |
 | [ClickHouse/ClickHouse#135508](https://github.com/ClickHouse/ClickHouse/pull/135508) | Accept wide integer offset and length in arraySlice on QBit | 2026-11-29 | 2026-11-30 |
 | [ClickHouse/ClickHouse#135499](https://github.com/ClickHouse/ClickHouse/pull/135499) | Reject SYSTEM queries with an incomplete FROM clause | 2026-11-29 | 2026-12-01 |
-| [cheaper-inference/OmniRoute#21525](https://github.com/cheaper-inference/OmniRoute/pull/21525) | fix(resilience): say the queue-budget 503 is local and how to clear it | 2026-11-28 | open |
+| [cheaper-inference/OmniRoute#21525](https://github.com/cheaper-inference/OmniRoute/pull/21525) | fix(resilience): say the queue-budget 503 is local and how to clear it | 2026-11-28 | 2026-12-16 |
 | [rtk-ai/rtk#5331](https://github.com/rtk-ai/rtk/pull/5331) | fix(git): print git show's bytes for a ref, tag or tree that is not a commit | 2026-11-28 | open |
 | [anomalyco/opencode#66913](https://github.com/anomalyco/opencode/pull/66913) | fix(core): bound the wait for a background compaction summary | 2026-11-28 | open |
 | [anomalyco/opencode#66903](https://github.com/anomalyco/opencode/pull/66903) | fix(desktop): mirror expired cookie deletions to the partner store | 2026-11-28 | open |
@@ -65,8 +69,8 @@ _last synced · 2026-12-15_ · [← back to profile](README.md)
 | [gaurav0107/superhuman#37](https://github.com/gaurav0107/superhuman/pull/37) | docs(readme): add track record and stars/site badges | 2026-11-16 | 2026-11-16 |
 | [gaurav0107/superhuman#36](https://github.com/gaurav0107/superhuman/pull/36) | feat: outcome sweep, PR caps, lock TTL, and opt-in cron docs | 2026-11-16 | 2026-11-16 |
 | [affaan-m/ECC#3938](https://github.com/affaan-m/ECC/pull/3938) | fix(gateguard): deny same-batch siblings of a first-touch denial | 2026-11-15 | 2026-11-19 |
-| [cheaper-inference/OmniRoute#20165](https://github.com/cheaper-inference/OmniRoute/pull/20165) | fix(backend): download the aarch64 CLIProxyAPI asset on ARM64 hosts | 2026-11-14 | open |
-| [jackwener/OpenCLI#2809](https://github.com/jackwener/OpenCLI/pull/2809) | fix(linkedin): read job-detail from the jobPostings API on SDUI job pages | 2026-11-12 | open |
+| [cheaper-inference/OmniRoute#20165](https://github.com/cheaper-inference/OmniRoute/pull/20165) | fix(backend): download the aarch64 CLIProxyAPI asset on ARM64 hosts | 2026-11-14 | 2026-12-16 |
+| [jackwener/OpenCLI#2809](https://github.com/jackwener/OpenCLI/pull/2809) | fix(linkedin): read job-detail from the jobPostings API on SDUI job pages | 2026-11-12 | 2026-12-16 |
 | [HKUDS/DeepTutor#2644](https://github.com/HKUDS/DeepTutor/pull/2644) | fix(desktop): activate the bundled core after an in-place upgrade | 2026-11-12 | 2026-11-15 |
 | [robotframework/robotframework#5856](https://github.com/robotframework/robotframework/pull/5856) | Add type argument to Convert To Number | 2026-11-11 | open |
 | [eosphoros-ai/DB-GPT#3376](https://github.com/eosphoros-ai/DB-GPT/pull/3376) | fix(agent): keep same-named resources in ResourcePack | 2026-11-11 | open |
@@ -354,19 +358,20 @@ _last synced · 2026-12-15_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [cheaper-inference/OmniRoute#23073](https://github.com/cheaper-inference/OmniRoute/pull/23073) | fix(sse): strip obfuscation joiners from native Claude tool arguments | 2026-12-16 |
+| [cheaper-inference/OmniRoute#23028](https://github.com/cheaper-inference/OmniRoute/pull/23028) | fix(resilience): opt-in one-sided p2c latency floor for untried connections | 2026-12-16 |
+| [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 |
+| [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 |
 | [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 |
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 |
 | [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 |
-| [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 |
 | [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 |
 | [HKUDS/DeepTutor#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(rag): keep PageIndex page images out of tool-message text | 2026-12-02 |
-| [ClickHouse/ClickHouse#135968](https://github.com/ClickHouse/ClickHouse/pull/135968) | Allow CAST from 128-bit and 256-bit integers to Decimal | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 |
 | [flutter/flutter#197593](https://github.com/flutter/flutter/pull/197593) | [flutter_tools] Don't crash the debug adapter on malformed UTF-8 in stdout | 2026-11-30 |
 | [ClickHouse/ClickHouse#135558](https://github.com/ClickHouse/ClickHouse/pull/135558) | Fix IN subqueries of a Merge row policy in a read shipped as a serialized query plan | 2026-11-30 |
-| [cheaper-inference/OmniRoute#21525](https://github.com/cheaper-inference/OmniRoute/pull/21525) | fix(resilience): say the queue-budget 503 is local and how to clear it | 2026-11-28 |
 | [rtk-ai/rtk#5331](https://github.com/rtk-ai/rtk/pull/5331) | fix(git): print git show's bytes for a ref, tag or tree that is not a commit | 2026-11-28 |
 | [anomalyco/opencode#66913](https://github.com/anomalyco/opencode/pull/66913) | fix(core): bound the wait for a background compaction summary | 2026-11-28 |
 | [anomalyco/opencode#66903](https://github.com/anomalyco/opencode/pull/66903) | fix(desktop): mirror expired cookie deletions to the partner store | 2026-11-28 |
@@ -377,8 +382,6 @@ _last synced · 2026-12-15_ · [← back to profile](README.md)
 | [davila7/claude-code-templates#1612](https://github.com/davila7/claude-code-templates/pull/1612) | fix(mods): jev-model-router hooks agent.spawn only when routeSubagentModel is on | 2026-11-18 |
 | [Significant-Gravitas/AutoGPT#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's library, not the admin's | 2026-11-17 |
 | [Significant-Gravitas/AutoGPT#16855](https://github.com/Significant-Gravitas/AutoGPT/pull/16855) | fix(backend): skip the workflow join when an expert's credentials are already seeded | 2026-11-17 |
-| [cheaper-inference/OmniRoute#20165](https://github.com/cheaper-inference/OmniRoute/pull/20165) | fix(backend): download the aarch64 CLIProxyAPI asset on ARM64 hosts | 2026-11-14 |
-| [jackwener/OpenCLI#2809](https://github.com/jackwener/OpenCLI/pull/2809) | fix(linkedin): read job-detail from the jobPostings API on SDUI job pages | 2026-11-12 |
 | [robotframework/robotframework#5856](https://github.com/robotframework/robotframework/pull/5856) | Add type argument to Convert To Number | 2026-11-11 |
 | [eosphoros-ai/DB-GPT#3376](https://github.com/eosphoros-ai/DB-GPT/pull/3376) | fix(agent): keep same-named resources in ResourcePack | 2026-11-11 |
 | [eosphoros-ai/DB-GPT#3375](https://github.com/eosphoros-ai/DB-GPT/pull/3375) | fix(sandbox): stop reparented children when local execution times out | 2026-11-11 |
