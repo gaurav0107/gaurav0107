@@ -1,17 +1,21 @@
 # Pull requests
 
-_last synced · 2026-12-16_ · [← back to profile](README.md)
+_last synced · 2026-12-17_ · [← back to profile](README.md)
 
-**221** merged · **86** open
+**226** merged · **85** open
 
 ## By month opened
 
-### December 2026 · 21 opened · 9 merged
+### December 2026 · 25 opened · 14 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
-| [cheaper-inference/OmniRoute#23073](https://github.com/cheaper-inference/OmniRoute/pull/23073) | fix(sse): strip obfuscation joiners from native Claude tool arguments | 2026-12-16 | open |
-| [cheaper-inference/OmniRoute#23028](https://github.com/cheaper-inference/OmniRoute/pull/23028) | fix(resilience): opt-in one-sided p2c latency floor for untried connections | 2026-12-16 | open |
+| [cheaper-inference/OmniRoute#23151](https://github.com/cheaper-inference/OmniRoute/pull/23151) | fix(api): keep a connection test's verdict off a key saved mid-probe | 2026-12-17 | open |
+| [cheaper-inference/OmniRoute#23144](https://github.com/cheaper-inference/OmniRoute/pull/23144) | fix(sse): handle non-text content and non-user roles in Ollama image translation | 2026-12-17 | 2026-12-17 |
+| [cheaper-inference/OmniRoute#23136](https://github.com/cheaper-inference/OmniRoute/pull/23136) | fix(providers): send the social profileArn for manually imported Kiro logins | 2026-12-17 | 2026-12-17 |
+| [cheaper-inference/OmniRoute#23112](https://github.com/cheaper-inference/OmniRoute/pull/23112) | fix(resilience): pass a duration to markBlocked from the pipeline semaphore hook | 2026-12-16 | 2026-12-16 |
+| [cheaper-inference/OmniRoute#23073](https://github.com/cheaper-inference/OmniRoute/pull/23073) | fix(sse): strip obfuscation joiners from native Claude tool arguments | 2026-12-16 | 2026-12-16 |
+| [cheaper-inference/OmniRoute#23028](https://github.com/cheaper-inference/OmniRoute/pull/23028) | fix(resilience): opt-in one-sided p2c latency floor for untried connections | 2026-12-16 | 2026-12-16 |
 | [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 | draft |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 | open |
 | [remotion-dev/remotion#14023](https://github.com/remotion-dev/remotion/pull/14023) | @remotion/media: Remove single-use getEstimatedDurationOfFrame() from the keyframe bank | 2026-12-13 | 2026-12-14 |
@@ -358,8 +362,7 @@ _last synced · 2026-12-16_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
-| [cheaper-inference/OmniRoute#23073](https://github.com/cheaper-inference/OmniRoute/pull/23073) | fix(sse): strip obfuscation joiners from native Claude tool arguments | 2026-12-16 |
-| [cheaper-inference/OmniRoute#23028](https://github.com/cheaper-inference/OmniRoute/pull/23028) | fix(resilience): opt-in one-sided p2c latency floor for untried connections | 2026-12-16 |
+| [cheaper-inference/OmniRoute#23151](https://github.com/cheaper-inference/OmniRoute/pull/23151) | fix(api): keep a connection test's verdict off a key saved mid-probe | 2026-12-17 |
 | [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 |
