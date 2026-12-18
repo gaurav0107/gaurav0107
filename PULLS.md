@@ -1,29 +1,34 @@
 # Pull requests
 
-_last synced · 2026-12-17_ · [← back to profile](README.md)
+_last synced · 2026-12-18_ · [← back to profile](README.md)
 
-**226** merged · **85** open
+**231** merged · **85** open
 
 ## By month opened
 
-### December 2026 · 25 opened · 14 merged
+### December 2026 · 30 opened · 19 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
-| [cheaper-inference/OmniRoute#23151](https://github.com/cheaper-inference/OmniRoute/pull/23151) | fix(api): keep a connection test's verdict off a key saved mid-probe | 2026-12-17 | open |
+| [cheaper-inference/OmniRoute#23289](https://github.com/cheaper-inference/OmniRoute/pull/23289) | fix(api): restore split PII surrogates when finish_reason arrives early | 2026-12-18 | 2026-12-18 |
+| [cheaper-inference/OmniRoute#23261](https://github.com/cheaper-inference/OmniRoute/pull/23261) | fix(executors): drop assistant reasoning_details for Meldport | 2026-12-18 | 2026-12-18 |
+| [cheaper-inference/OmniRoute#23243](https://github.com/cheaper-inference/OmniRoute/pull/23243) | fix(dashboard): keep Save Semantic Cache available when the toggle is off | 2026-12-18 | 2026-12-18 |
+| [cheaper-inference/OmniRoute#23180](https://github.com/cheaper-inference/OmniRoute/pull/23180) | feat(mcp): annotate core MCP tools so clients can tell read-only lookups apart | 2026-12-17 | open |
+| [cheaper-inference/OmniRoute#23165](https://github.com/cheaper-inference/OmniRoute/pull/23165) | fix(resilience): log why Wait for Cooldown declines a wait and lift the 5 minute budget cap | 2026-12-17 | 2026-12-17 |
+| [cheaper-inference/OmniRoute#23151](https://github.com/cheaper-inference/OmniRoute/pull/23151) | fix(api): keep a connection test's verdict off a key saved mid-probe | 2026-12-17 | 2026-12-17 |
 | [cheaper-inference/OmniRoute#23144](https://github.com/cheaper-inference/OmniRoute/pull/23144) | fix(sse): handle non-text content and non-user roles in Ollama image translation | 2026-12-17 | 2026-12-17 |
 | [cheaper-inference/OmniRoute#23136](https://github.com/cheaper-inference/OmniRoute/pull/23136) | fix(providers): send the social profileArn for manually imported Kiro logins | 2026-12-17 | 2026-12-17 |
 | [cheaper-inference/OmniRoute#23112](https://github.com/cheaper-inference/OmniRoute/pull/23112) | fix(resilience): pass a duration to markBlocked from the pipeline semaphore hook | 2026-12-16 | 2026-12-16 |
 | [cheaper-inference/OmniRoute#23073](https://github.com/cheaper-inference/OmniRoute/pull/23073) | fix(sse): strip obfuscation joiners from native Claude tool arguments | 2026-12-16 | 2026-12-16 |
 | [cheaper-inference/OmniRoute#23028](https://github.com/cheaper-inference/OmniRoute/pull/23028) | fix(resilience): opt-in one-sided p2c latency floor for untried connections | 2026-12-16 | 2026-12-16 |
-| [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 | draft |
+| [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 | open |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 | open |
 | [remotion-dev/remotion#14023](https://github.com/remotion-dev/remotion/pull/14023) | @remotion/media: Remove single-use getEstimatedDurationOfFrame() from the keyframe bank | 2026-12-13 | 2026-12-14 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 | open |
 | [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 | open |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 | draft |
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 | open |
-| [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 | draft |
+| [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 | open |
 | [HKUDS/DeepTutor#3347](https://github.com/HKUDS/DeepTutor/pull/3347) | fix(mastery): comment on a graded answer before posing the next question | 2026-12-07 | 2026-12-08 |
 | [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 | 2026-12-16 |
 | [HKUDS/DeepTutor#3246](https://github.com/HKUDS/DeepTutor/pull/3246) | fix(web): keep My Agents selection in custom workspaces | 2026-12-04 | 2026-12-07 |
@@ -362,7 +367,7 @@ _last synced · 2026-12-17_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
-| [cheaper-inference/OmniRoute#23151](https://github.com/cheaper-inference/OmniRoute/pull/23151) | fix(api): keep a connection test's verdict off a key saved mid-probe | 2026-12-17 |
+| [cheaper-inference/OmniRoute#23180](https://github.com/cheaper-inference/OmniRoute/pull/23180) | feat(mcp): annotate core MCP tools so clients can tell read-only lookups apart | 2026-12-17 |
 | [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 |
