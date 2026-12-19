@@ -1,15 +1,17 @@
 # Pull requests
 
-_last synced · 2026-12-18_ · [← back to profile](README.md)
+_last synced · 2026-12-19_ · [← back to profile](README.md)
 
-**231** merged · **85** open
+**231** merged · **87** open
 
 ## By month opened
 
-### December 2026 · 30 opened · 19 merged
+### December 2026 · 32 opened · 19 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [cheaper-inference/OmniRoute#23380](https://github.com/cheaper-inference/OmniRoute/pull/23380) | fix(dashboard): show the Vision capable checkbox on built-in provider model rows | 2026-12-19 | open |
+| [cheaper-inference/OmniRoute#23351](https://github.com/cheaper-inference/OmniRoute/pull/23351) | fix(executors): always send store=false to native Codex | 2026-12-18 | open |
 | [cheaper-inference/OmniRoute#23289](https://github.com/cheaper-inference/OmniRoute/pull/23289) | fix(api): restore split PII surrogates when finish_reason arrives early | 2026-12-18 | 2026-12-18 |
 | [cheaper-inference/OmniRoute#23261](https://github.com/cheaper-inference/OmniRoute/pull/23261) | fix(executors): drop assistant reasoning_details for Meldport | 2026-12-18 | 2026-12-18 |
 | [cheaper-inference/OmniRoute#23243](https://github.com/cheaper-inference/OmniRoute/pull/23243) | fix(dashboard): keep Save Semantic Cache available when the toggle is off | 2026-12-18 | 2026-12-18 |
@@ -367,6 +369,8 @@ _last synced · 2026-12-18_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [cheaper-inference/OmniRoute#23380](https://github.com/cheaper-inference/OmniRoute/pull/23380) | fix(dashboard): show the Vision capable checkbox on built-in provider model rows | 2026-12-19 |
+| [cheaper-inference/OmniRoute#23351](https://github.com/cheaper-inference/OmniRoute/pull/23351) | fix(executors): always send store=false to native Codex | 2026-12-18 |
 | [cheaper-inference/OmniRoute#23180](https://github.com/cheaper-inference/OmniRoute/pull/23180) | feat(mcp): annotate core MCP tools so clients can tell read-only lookups apart | 2026-12-17 |
 | [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 |
