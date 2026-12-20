@@ -1,17 +1,21 @@
 # Pull requests
 
-_last synced · 2026-12-19_ · [← back to profile](README.md)
+_last synced · 2026-12-20_ · [← back to profile](README.md)
 
-**231** merged · **87** open
+**236** merged · **86** open
 
 ## By month opened
 
-### December 2026 · 32 opened · 19 merged
+### December 2026 · 36 opened · 23 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
-| [cheaper-inference/OmniRoute#23380](https://github.com/cheaper-inference/OmniRoute/pull/23380) | fix(dashboard): show the Vision capable checkbox on built-in provider model rows | 2026-12-19 | open |
-| [cheaper-inference/OmniRoute#23351](https://github.com/cheaper-inference/OmniRoute/pull/23351) | fix(executors): always send store=false to native Codex | 2026-12-18 | open |
+| [cheaper-inference/OmniRoute#23664](https://github.com/cheaper-inference/OmniRoute/pull/23664) | fix(api): convert textual tool calls on the Responses lane | 2026-12-20 | open |
+| [remotion-dev/remotion#14446](https://github.com/remotion-dev/remotion/pull/14446) | @remotion/eslint-config-flat: Bundle semver 6.3.2 | 2026-12-20 | open |
+| [cheaper-inference/OmniRoute#23646](https://github.com/cheaper-inference/OmniRoute/pull/23646) | fix(providers): reject arena model names missing from the catalog | 2026-12-20 | open |
+| [cheaper-inference/OmniRoute#23609](https://github.com/cheaper-inference/OmniRoute/pull/23609) | fix(providers): accept Gemini Web cookie pairs pasted without semicolons | 2026-12-19 | 2026-12-20 |
+| [cheaper-inference/OmniRoute#23598](https://github.com/cheaper-inference/OmniRoute/pull/23598) | fix(dashboard): recover visible polling from stalled network reads | 2026-12-19 | 2026-12-20 |
+| [cheaper-inference/OmniRoute#23380](https://github.com/cheaper-inference/OmniRoute/pull/23380) | fix(dashboard): show the Vision capable checkbox on built-in provider model rows | 2026-12-19 | 2026-12-19 |
 | [cheaper-inference/OmniRoute#23289](https://github.com/cheaper-inference/OmniRoute/pull/23289) | fix(api): restore split PII surrogates when finish_reason arrives early | 2026-12-18 | 2026-12-18 |
 | [cheaper-inference/OmniRoute#23261](https://github.com/cheaper-inference/OmniRoute/pull/23261) | fix(executors): drop assistant reasoning_details for Meldport | 2026-12-18 | 2026-12-18 |
 | [cheaper-inference/OmniRoute#23243](https://github.com/cheaper-inference/OmniRoute/pull/23243) | fix(dashboard): keep Save Semantic Cache available when the toggle is off | 2026-12-18 | 2026-12-18 |
@@ -30,7 +34,7 @@ _last synced · 2026-12-19_ · [← back to profile](README.md)
 | [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 | open |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 | draft |
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 | open |
-| [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 | open |
+| [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 | 2026-12-19 |
 | [HKUDS/DeepTutor#3347](https://github.com/HKUDS/DeepTutor/pull/3347) | fix(mastery): comment on a graded answer before posing the next question | 2026-12-07 | 2026-12-08 |
 | [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 | 2026-12-16 |
 | [HKUDS/DeepTutor#3246](https://github.com/HKUDS/DeepTutor/pull/3246) | fix(web): keep My Agents selection in custom workspaces | 2026-12-04 | 2026-12-07 |
@@ -160,12 +164,12 @@ _last synced · 2026-12-19_ · [← back to profile](README.md)
 | [koalaman/shellcheck#3558](https://github.com/koalaman/shellcheck/pull/3558) | fix(SC2292): do not add an extra ] when the test was closed with ]] | 2026-10-12 | 2026-10-14 |
 | [denoland/deno#37012](https://github.com/denoland/deno/pull/37012) | fix: strip leading UTF-8 BOM from .env and .npmrc files | 2026-10-12 | open |
 
-### September 2026 · 2 opened · 1 merged
+### September 2026 · 2 opened · 2 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
 | [ZhuLinsen/daily_stock_analysis#2368](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2368) | fix: use full English stock analysis prompt templates when REPORT_LANGUAGE=en | 2026-09-29 | 2026-09-30 |
-| [khoj-ai/khoj#1430](https://github.com/khoj-ai/khoj/pull/1430) | Fix crash when chat tool selection falls back to agent's configured tools | 2026-09-23 | open |
+| [khoj-ai/khoj#1430](https://github.com/khoj-ai/khoj/pull/1430) | Fix crash when chat tool selection falls back to agent's configured tools | 2026-09-23 | 2026-12-20 |
 
 ### July 2026 · 77 opened · 60 merged
 
@@ -369,8 +373,9 @@ _last synced · 2026-12-19_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
-| [cheaper-inference/OmniRoute#23380](https://github.com/cheaper-inference/OmniRoute/pull/23380) | fix(dashboard): show the Vision capable checkbox on built-in provider model rows | 2026-12-19 |
-| [cheaper-inference/OmniRoute#23351](https://github.com/cheaper-inference/OmniRoute/pull/23351) | fix(executors): always send store=false to native Codex | 2026-12-18 |
+| [cheaper-inference/OmniRoute#23664](https://github.com/cheaper-inference/OmniRoute/pull/23664) | fix(api): convert textual tool calls on the Responses lane | 2026-12-20 |
+| [remotion-dev/remotion#14446](https://github.com/remotion-dev/remotion/pull/14446) | @remotion/eslint-config-flat: Bundle semver 6.3.2 | 2026-12-20 |
+| [cheaper-inference/OmniRoute#23646](https://github.com/cheaper-inference/OmniRoute/pull/23646) | fix(providers): reject arena model names missing from the catalog | 2026-12-20 |
 | [cheaper-inference/OmniRoute#23180](https://github.com/cheaper-inference/OmniRoute/pull/23180) | feat(mcp): annotate core MCP tools so clients can tell read-only lookups apart | 2026-12-17 |
 | [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 |
@@ -378,7 +383,6 @@ _last synced · 2026-12-19_ · [← back to profile](README.md)
 | [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 |
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 |
-| [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 |
 | [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 |
 | [HKUDS/DeepTutor#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(rag): keep PageIndex page images out of tool-message text | 2026-12-02 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 |
@@ -419,7 +423,6 @@ _last synced · 2026-12-19_ · [← back to profile](README.md)
 | [obra/superpowers#2504](https://github.com/obra/superpowers/pull/2504) | fix(codex): fall back to sha256sum when shasum is unavailable | 2026-10-12 |
 | [ant-design/ant-design#59550](https://github.com/ant-design/ant-design/pull/59550) | fix(Table): keep selection column width in virtual mode | 2026-10-12 |
 | [denoland/deno#37012](https://github.com/denoland/deno/pull/37012) | fix: strip leading UTF-8 BOM from .env and .npmrc files | 2026-10-12 |
-| [khoj-ai/khoj#1430](https://github.com/khoj-ai/khoj/pull/1430) | Fix crash when chat tool selection falls back to agent's configured tools | 2026-09-23 |
 | [ollama/ollama#17407](https://github.com/ollama/ollama/pull/17407) | api: coerce tool call arguments declared with oneOf | 2026-07-26 |
 | [microsoft/markitdown#2245](https://github.com/microsoft/markitdown/pull/2245) | fix: resolve Outlook 365 sender address and convert HTML-only message bodies | 2026-07-26 |
 | [excalidraw/excalidraw#11764](https://github.com/excalidraw/excalidraw/pull/11764) | fix(packages/excalidraw): guard missing FontFace.unicodeRange in svg export | 2026-07-26 |
