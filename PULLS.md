@@ -1,18 +1,20 @@
 # Pull requests
 
-_last synced · 2026-12-20_ · [← back to profile](README.md)
+_last synced · 2026-12-21_ · [← back to profile](README.md)
 
-**236** merged · **86** open
+**239** merged · **85** open
 
 ## By month opened
 
-### December 2026 · 36 opened · 23 merged
+### December 2026 · 38 opened · 25 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
-| [cheaper-inference/OmniRoute#23664](https://github.com/cheaper-inference/OmniRoute/pull/23664) | fix(api): convert textual tool calls on the Responses lane | 2026-12-20 | open |
+| [apache/superset#48258](https://github.com/apache/superset/pull/48258) | test(mcp): give the stuck user lookup PNG test room to reply before the tool deadline | 2026-12-21 | draft |
+| [remotion-dev/remotion#14454](https://github.com/remotion-dev/remotion/pull/14454) | @remotion/eslint-plugin: Ignore destructured properties in non-pure-animation and slow-css-property | 2026-12-20 | draft |
+| [cheaper-inference/OmniRoute#23664](https://github.com/cheaper-inference/OmniRoute/pull/23664) | fix(api): convert textual tool calls on the Responses lane | 2026-12-20 | 2026-12-21 |
 | [remotion-dev/remotion#14446](https://github.com/remotion-dev/remotion/pull/14446) | @remotion/eslint-config-flat: Bundle semver 6.3.2 | 2026-12-20 | open |
-| [cheaper-inference/OmniRoute#23646](https://github.com/cheaper-inference/OmniRoute/pull/23646) | fix(providers): reject arena model names missing from the catalog | 2026-12-20 | open |
+| [cheaper-inference/OmniRoute#23646](https://github.com/cheaper-inference/OmniRoute/pull/23646) | fix(providers): reject arena model names missing from the catalog | 2026-12-20 | 2026-12-20 |
 | [cheaper-inference/OmniRoute#23609](https://github.com/cheaper-inference/OmniRoute/pull/23609) | fix(providers): accept Gemini Web cookie pairs pasted without semicolons | 2026-12-19 | 2026-12-20 |
 | [cheaper-inference/OmniRoute#23598](https://github.com/cheaper-inference/OmniRoute/pull/23598) | fix(dashboard): recover visible polling from stalled network reads | 2026-12-19 | 2026-12-20 |
 | [cheaper-inference/OmniRoute#23380](https://github.com/cheaper-inference/OmniRoute/pull/23380) | fix(dashboard): show the Vision capable checkbox on built-in provider model rows | 2026-12-19 | 2026-12-19 |
@@ -47,7 +49,7 @@ _last synced · 2026-12-20_ · [← back to profile](README.md)
 | [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
 
-### November 2026 · 76 opened · 47 merged
+### November 2026 · 76 opened · 48 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -109,7 +111,7 @@ _last synced · 2026-12-20_ · [← back to profile](README.md)
 | [tursodatabase/turso#11562](https://github.com/tursodatabase/turso/pull/11562) | core/translate: find a CTE by name in the nearest scope | 2026-11-07 | 2026-11-10 |
 | [eosphoros-ai/DB-GPT#3364](https://github.com/eosphoros-ai/DB-GPT/pull/3364) | fix(datasource): reflect table metadata lazily in RDBMSConnector | 2026-11-06 | open |
 | [mochajs/mocha#6472](https://github.com/mochajs/mocha/pull/6472) | fix: resolve relative paths in unloadFile against cwd | 2026-11-06 | open |
-| [jackwener/OpenCLI#2787](https://github.com/jackwener/OpenCLI/pull/2787) | feat(auth): report refreshed when auth refresh extends session cookie expiry | 2026-11-06 | open |
+| [jackwener/OpenCLI#2787](https://github.com/jackwener/OpenCLI/pull/2787) | feat(auth): report refreshed when auth refresh extends session cookie expiry | 2026-11-06 | 2026-12-20 |
 | [eosphoros-ai/DB-GPT#3362](https://github.com/eosphoros-ai/DB-GPT/pull/3362) | fix(app): keep hidden internal datasources out of agent and editor access | 2026-11-05 | open |
 | [pingcap/tidb#72756](https://github.com/pingcap/tidb/pull/72756) | planner: fix slow_query time predicates on the Unix epoch being ignored | 2026-11-05 | open |
 | [jackwener/OpenCLI#2775](https://github.com/jackwener/OpenCLI/pull/2775) | feat(auth): suggest the site login command on not_logged_in rows | 2026-11-05 | 2026-11-05 |
@@ -373,9 +375,9 @@ _last synced · 2026-12-20_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
-| [cheaper-inference/OmniRoute#23664](https://github.com/cheaper-inference/OmniRoute/pull/23664) | fix(api): convert textual tool calls on the Responses lane | 2026-12-20 |
+| [apache/superset#48258](https://github.com/apache/superset/pull/48258) | test(mcp): give the stuck user lookup PNG test room to reply before the tool deadline | 2026-12-21 |
+| [remotion-dev/remotion#14454](https://github.com/remotion-dev/remotion/pull/14454) | @remotion/eslint-plugin: Ignore destructured properties in non-pure-animation and slow-css-property | 2026-12-20 |
 | [remotion-dev/remotion#14446](https://github.com/remotion-dev/remotion/pull/14446) | @remotion/eslint-config-flat: Bundle semver 6.3.2 | 2026-12-20 |
-| [cheaper-inference/OmniRoute#23646](https://github.com/cheaper-inference/OmniRoute/pull/23646) | fix(providers): reject arena model names missing from the catalog | 2026-12-20 |
 | [cheaper-inference/OmniRoute#23180](https://github.com/cheaper-inference/OmniRoute/pull/23180) | feat(mcp): annotate core MCP tools so clients can tell read-only lookups apart | 2026-12-17 |
 | [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 |
@@ -409,7 +411,6 @@ _last synced · 2026-12-20_ · [← back to profile](README.md)
 | [tursodatabase/turso#11593](https://github.com/tursodatabase/turso/pull/11593) | core/translate: leave IF NOT EXISTS out of a virtual table's stored SQL | 2026-11-08 |
 | [eosphoros-ai/DB-GPT#3364](https://github.com/eosphoros-ai/DB-GPT/pull/3364) | fix(datasource): reflect table metadata lazily in RDBMSConnector | 2026-11-06 |
 | [mochajs/mocha#6472](https://github.com/mochajs/mocha/pull/6472) | fix: resolve relative paths in unloadFile against cwd | 2026-11-06 |
-| [jackwener/OpenCLI#2787](https://github.com/jackwener/OpenCLI/pull/2787) | feat(auth): report refreshed when auth refresh extends session cookie expiry | 2026-11-06 |
 | [eosphoros-ai/DB-GPT#3362](https://github.com/eosphoros-ai/DB-GPT/pull/3362) | fix(app): keep hidden internal datasources out of agent and editor access | 2026-11-05 |
 | [pingcap/tidb#72756](https://github.com/pingcap/tidb/pull/72756) | planner: fix slow_query time predicates on the Unix epoch being ignored | 2026-11-05 |
 | [pingcap/tidb#72725](https://github.com/pingcap/tidb/pull/72725) | expression: report ESCAPE evaluation errors in vectorized ILIKE | 2026-11-05 |
