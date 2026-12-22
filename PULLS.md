@@ -1,19 +1,22 @@
 # Pull requests
 
-_last synced · 2026-12-21_ · [← back to profile](README.md)
+_last synced · 2026-12-22_ · [← back to profile](README.md)
 
-**239** merged · **85** open
+**242** merged · **85** open
 
 ## By month opened
 
-### December 2026 · 38 opened · 25 merged
+### December 2026 · 41 opened · 28 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
-| [apache/superset#48258](https://github.com/apache/superset/pull/48258) | test(mcp): give the stuck user lookup PNG test room to reply before the tool deadline | 2026-12-21 | draft |
-| [remotion-dev/remotion#14454](https://github.com/remotion-dev/remotion/pull/14454) | @remotion/eslint-plugin: Ignore destructured properties in non-pure-animation and slow-css-property | 2026-12-20 | draft |
+| [cheaper-inference/OmniRoute#23760](https://github.com/cheaper-inference/OmniRoute/pull/23760) | fix(providers): refresh the bundled Arena model catalog | 2026-12-22 | open |
+| [ayghri/i-have-adhd#338](https://github.com/ayghri/i-have-adhd/pull/338) | fix(pi): turn ADHD mode off for punctuated or task-prefixed stop phrases | 2026-12-22 | draft |
+| [cheaper-inference/OmniRoute#23746](https://github.com/cheaper-inference/OmniRoute/pull/23746) | fix(providers): fail the muse-spark-web connection test when Playwright Chromium is missing | 2026-12-22 | open |
+| [cheaper-inference/OmniRoute#23703](https://github.com/cheaper-inference/OmniRoute/pull/23703) | fix(providers): send a stable session_id for Sign in with ChatGPT requests | 2026-12-21 | 2026-12-21 |
+| [apache/superset#48258](https://github.com/apache/superset/pull/48258) | test(mcp): give the stuck user lookup PNG test room to reply before the tool deadline | 2026-12-21 | open |
 | [cheaper-inference/OmniRoute#23664](https://github.com/cheaper-inference/OmniRoute/pull/23664) | fix(api): convert textual tool calls on the Responses lane | 2026-12-20 | 2026-12-21 |
-| [remotion-dev/remotion#14446](https://github.com/remotion-dev/remotion/pull/14446) | @remotion/eslint-config-flat: Bundle semver 6.3.2 | 2026-12-20 | open |
+| [remotion-dev/remotion#14446](https://github.com/remotion-dev/remotion/pull/14446) | @remotion/eslint-config-flat: Bundle semver 6.3.2 | 2026-12-20 | 2026-12-21 |
 | [cheaper-inference/OmniRoute#23646](https://github.com/cheaper-inference/OmniRoute/pull/23646) | fix(providers): reject arena model names missing from the catalog | 2026-12-20 | 2026-12-20 |
 | [cheaper-inference/OmniRoute#23609](https://github.com/cheaper-inference/OmniRoute/pull/23609) | fix(providers): accept Gemini Web cookie pairs pasted without semicolons | 2026-12-19 | 2026-12-20 |
 | [cheaper-inference/OmniRoute#23598](https://github.com/cheaper-inference/OmniRoute/pull/23598) | fix(dashboard): recover visible polling from stalled network reads | 2026-12-19 | 2026-12-20 |
@@ -29,7 +32,7 @@ _last synced · 2026-12-21_ · [← back to profile](README.md)
 | [cheaper-inference/OmniRoute#23112](https://github.com/cheaper-inference/OmniRoute/pull/23112) | fix(resilience): pass a duration to markBlocked from the pipeline semaphore hook | 2026-12-16 | 2026-12-16 |
 | [cheaper-inference/OmniRoute#23073](https://github.com/cheaper-inference/OmniRoute/pull/23073) | fix(sse): strip obfuscation joiners from native Claude tool arguments | 2026-12-16 | 2026-12-16 |
 | [cheaper-inference/OmniRoute#23028](https://github.com/cheaper-inference/OmniRoute/pull/23028) | fix(resilience): opt-in one-sided p2c latency floor for untried connections | 2026-12-16 | 2026-12-16 |
-| [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 | open |
+| [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 | 2026-12-22 |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 | open |
 | [remotion-dev/remotion#14023](https://github.com/remotion-dev/remotion/pull/14023) | @remotion/media: Remove single-use getEstimatedDurationOfFrame() from the keyframe bank | 2026-12-13 | 2026-12-14 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 | open |
@@ -375,11 +378,11 @@ _last synced · 2026-12-21_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [cheaper-inference/OmniRoute#23760](https://github.com/cheaper-inference/OmniRoute/pull/23760) | fix(providers): refresh the bundled Arena model catalog | 2026-12-22 |
+| [ayghri/i-have-adhd#338](https://github.com/ayghri/i-have-adhd/pull/338) | fix(pi): turn ADHD mode off for punctuated or task-prefixed stop phrases | 2026-12-22 |
+| [cheaper-inference/OmniRoute#23746](https://github.com/cheaper-inference/OmniRoute/pull/23746) | fix(providers): fail the muse-spark-web connection test when Playwright Chromium is missing | 2026-12-22 |
 | [apache/superset#48258](https://github.com/apache/superset/pull/48258) | test(mcp): give the stuck user lookup PNG test room to reply before the tool deadline | 2026-12-21 |
-| [remotion-dev/remotion#14454](https://github.com/remotion-dev/remotion/pull/14454) | @remotion/eslint-plugin: Ignore destructured properties in non-pure-animation and slow-css-property | 2026-12-20 |
-| [remotion-dev/remotion#14446](https://github.com/remotion-dev/remotion/pull/14446) | @remotion/eslint-config-flat: Bundle semver 6.3.2 | 2026-12-20 |
 | [cheaper-inference/OmniRoute#23180](https://github.com/cheaper-inference/OmniRoute/pull/23180) | feat(mcp): annotate core MCP tools so clients can tell read-only lookups apart | 2026-12-17 |
-| [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 |
 | [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 |
