@@ -1,20 +1,23 @@
 # Pull requests
 
-_last synced · 2026-12-22_ · [← back to profile](README.md)
+_last synced · 2026-12-23_ · [← back to profile](README.md)
 
-**242** merged · **85** open
+**247** merged · **82** open
 
 ## By month opened
 
-### December 2026 · 41 opened · 28 merged
+### December 2026 · 43 opened · 33 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
-| [cheaper-inference/OmniRoute#23760](https://github.com/cheaper-inference/OmniRoute/pull/23760) | fix(providers): refresh the bundled Arena model catalog | 2026-12-22 | open |
+| [cheaper-inference/OmniRoute#23847](https://github.com/cheaper-inference/OmniRoute/pull/23847) | fix(resilience): tell the cached-quota recheck time apart from the window reset | 2026-12-23 | open |
+| [cheaper-inference/OmniRoute#23810](https://github.com/cheaper-inference/OmniRoute/pull/23810) | fix(cli): ask for an API key when a launch is refused without one | 2026-12-22 | 2026-12-23 |
+| [mealwise-si/mealwise-web#1](https://github.com/mealwise-si/mealwise-web/pull/1) | Serve the font from the site; sign-in is phone or Apple | 2026-12-22 | 2026-12-22 |
+| [cheaper-inference/OmniRoute#23760](https://github.com/cheaper-inference/OmniRoute/pull/23760) | fix(providers): refresh the bundled Arena model catalog | 2026-12-22 | 2026-12-23 |
 | [ayghri/i-have-adhd#338](https://github.com/ayghri/i-have-adhd/pull/338) | fix(pi): turn ADHD mode off for punctuated or task-prefixed stop phrases | 2026-12-22 | draft |
-| [cheaper-inference/OmniRoute#23746](https://github.com/cheaper-inference/OmniRoute/pull/23746) | fix(providers): fail the muse-spark-web connection test when Playwright Chromium is missing | 2026-12-22 | open |
+| [cheaper-inference/OmniRoute#23746](https://github.com/cheaper-inference/OmniRoute/pull/23746) | fix(providers): fail the muse-spark-web connection test when Playwright Chromium is missing | 2026-12-22 | 2026-12-22 |
 | [cheaper-inference/OmniRoute#23703](https://github.com/cheaper-inference/OmniRoute/pull/23703) | fix(providers): send a stable session_id for Sign in with ChatGPT requests | 2026-12-21 | 2026-12-21 |
-| [apache/superset#48258](https://github.com/apache/superset/pull/48258) | test(mcp): give the stuck user lookup PNG test room to reply before the tool deadline | 2026-12-21 | open |
+| [apache/superset#48258](https://github.com/apache/superset/pull/48258) | test(mcp): give the stuck user lookup PNG test room to reply before the tool deadline | 2026-12-21 | 2026-12-22 |
 | [cheaper-inference/OmniRoute#23664](https://github.com/cheaper-inference/OmniRoute/pull/23664) | fix(api): convert textual tool calls on the Responses lane | 2026-12-20 | 2026-12-21 |
 | [remotion-dev/remotion#14446](https://github.com/remotion-dev/remotion/pull/14446) | @remotion/eslint-config-flat: Bundle semver 6.3.2 | 2026-12-20 | 2026-12-21 |
 | [cheaper-inference/OmniRoute#23646](https://github.com/cheaper-inference/OmniRoute/pull/23646) | fix(providers): reject arena model names missing from the catalog | 2026-12-20 | 2026-12-20 |
@@ -36,7 +39,6 @@ _last synced · 2026-12-22_ · [← back to profile](README.md)
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 | open |
 | [remotion-dev/remotion#14023](https://github.com/remotion-dev/remotion/pull/14023) | @remotion/media: Remove single-use getEstimatedDurationOfFrame() from the keyframe bank | 2026-12-13 | 2026-12-14 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 | open |
-| [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 | open |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 | draft |
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 | open |
 | [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 | 2026-12-19 |
@@ -378,14 +380,11 @@ _last synced · 2026-12-22_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
-| [cheaper-inference/OmniRoute#23760](https://github.com/cheaper-inference/OmniRoute/pull/23760) | fix(providers): refresh the bundled Arena model catalog | 2026-12-22 |
+| [cheaper-inference/OmniRoute#23847](https://github.com/cheaper-inference/OmniRoute/pull/23847) | fix(resilience): tell the cached-quota recheck time apart from the window reset | 2026-12-23 |
 | [ayghri/i-have-adhd#338](https://github.com/ayghri/i-have-adhd/pull/338) | fix(pi): turn ADHD mode off for punctuated or task-prefixed stop phrases | 2026-12-22 |
-| [cheaper-inference/OmniRoute#23746](https://github.com/cheaper-inference/OmniRoute/pull/23746) | fix(providers): fail the muse-spark-web connection test when Playwright Chromium is missing | 2026-12-22 |
-| [apache/superset#48258](https://github.com/apache/superset/pull/48258) | test(mcp): give the stuck user lookup PNG test room to reply before the tool deadline | 2026-12-21 |
 | [cheaper-inference/OmniRoute#23180](https://github.com/cheaper-inference/OmniRoute/pull/23180) | feat(mcp): annotate core MCP tools so clients can tell read-only lookups apart | 2026-12-17 |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 |
-| [mudler/LocalAI#13763](https://github.com/mudler/LocalAI/pull/13763) | fix(xsysinfo): skip AMD cards the container cannot open | 2026-12-09 |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 |
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 |
 | [headroomlabs-ai/headroom#5159](https://github.com/headroomlabs-ai/headroom/pull/5159) | fix(wrap): print ENABLE_TOOL_SEARCH=false for vscode-claude --no-configure | 2026-12-02 |
