@@ -1,16 +1,20 @@
 # Pull requests
 
-_last synced · 2026-12-23_ · [← back to profile](README.md)
+_last synced · 2026-12-24_ · [← back to profile](README.md)
 
-**247** merged · **82** open
+**249** merged · **84** open
 
 ## By month opened
 
-### December 2026 · 43 opened · 33 merged
+### December 2026 · 47 opened · 35 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
-| [cheaper-inference/OmniRoute#23847](https://github.com/cheaper-inference/OmniRoute/pull/23847) | fix(resilience): tell the cached-quota recheck time apart from the window reset | 2026-12-23 | open |
+| [apache/superset#48558](https://github.com/apache/superset/pull/48558) | fix(sqllab): apply the row limit to CTAS/CVAS when SQLLAB_CTAS_NO_LIMIT is off | 2026-12-24 | draft |
+| [cheaper-inference/OmniRoute#23969](https://github.com/cheaper-inference/OmniRoute/pull/23969) | test(resilience): answer every pipelined command in the fake Redis (Node 26 nightly) | 2026-12-24 | open |
+| [cheaper-inference/OmniRoute#23937](https://github.com/cheaper-inference/OmniRoute/pull/23937) | fix(sse): fail translate-mode streams on bare upstream error JSON (#23797) | 2026-12-23 | open |
+| [remotion-dev/remotion#14709](https://github.com/remotion-dev/remotion/pull/14709) | @remotion/renderer: Report Chromium's termination status and error code when a page crashes | 2026-12-23 | 2026-12-23 |
+| [cheaper-inference/OmniRoute#23847](https://github.com/cheaper-inference/OmniRoute/pull/23847) | fix(resilience): tell the cached-quota recheck time apart from the window reset | 2026-12-23 | 2026-12-23 |
 | [cheaper-inference/OmniRoute#23810](https://github.com/cheaper-inference/OmniRoute/pull/23810) | fix(cli): ask for an API key when a launch is refused without one | 2026-12-22 | 2026-12-23 |
 | [mealwise-si/mealwise-web#1](https://github.com/mealwise-si/mealwise-web/pull/1) | Serve the font from the site; sign-in is phone or Apple | 2026-12-22 | 2026-12-22 |
 | [cheaper-inference/OmniRoute#23760](https://github.com/cheaper-inference/OmniRoute/pull/23760) | fix(providers): refresh the bundled Arena model catalog | 2026-12-22 | 2026-12-23 |
@@ -380,7 +384,9 @@ _last synced · 2026-12-23_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
-| [cheaper-inference/OmniRoute#23847](https://github.com/cheaper-inference/OmniRoute/pull/23847) | fix(resilience): tell the cached-quota recheck time apart from the window reset | 2026-12-23 |
+| [apache/superset#48558](https://github.com/apache/superset/pull/48558) | fix(sqllab): apply the row limit to CTAS/CVAS when SQLLAB_CTAS_NO_LIMIT is off | 2026-12-24 |
+| [cheaper-inference/OmniRoute#23969](https://github.com/cheaper-inference/OmniRoute/pull/23969) | test(resilience): answer every pipelined command in the fake Redis (Node 26 nightly) | 2026-12-24 |
+| [cheaper-inference/OmniRoute#23937](https://github.com/cheaper-inference/OmniRoute/pull/23937) | fix(sse): fail translate-mode streams on bare upstream error JSON (#23797) | 2026-12-23 |
 | [ayghri/i-have-adhd#338](https://github.com/ayghri/i-have-adhd/pull/338) | fix(pi): turn ADHD mode off for punctuated or task-prefixed stop phrases | 2026-12-22 |
 | [cheaper-inference/OmniRoute#23180](https://github.com/cheaper-inference/OmniRoute/pull/23180) | feat(mcp): annotate core MCP tools so clients can tell read-only lookups apart | 2026-12-17 |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 |
