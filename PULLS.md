@@ -1,17 +1,18 @@
 # Pull requests
 
-_last synced · 2026-12-24_ · [← back to profile](README.md)
+_last synced · 2026-12-25_ · [← back to profile](README.md)
 
-**249** merged · **84** open
+**251** merged · **83** open
 
 ## By month opened
 
-### December 2026 · 47 opened · 35 merged
+### December 2026 · 48 opened · 36 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
+| [remotion-dev/remotion#14806](https://github.com/remotion-dev/remotion/pull/14806) | @remotion/codemods: Fix adding an effect to a <TransitionSeries.Sequence> | 2026-12-24 | open |
 | [apache/superset#48558](https://github.com/apache/superset/pull/48558) | fix(sqllab): apply the row limit to CTAS/CVAS when SQLLAB_CTAS_NO_LIMIT is off | 2026-12-24 | draft |
-| [cheaper-inference/OmniRoute#23969](https://github.com/cheaper-inference/OmniRoute/pull/23969) | test(resilience): answer every pipelined command in the fake Redis (Node 26 nightly) | 2026-12-24 | open |
+| [cheaper-inference/OmniRoute#23969](https://github.com/cheaper-inference/OmniRoute/pull/23969) | test(resilience): answer every pipelined command in the fake Redis (Node 26 nightly) | 2026-12-24 | 2026-12-24 |
 | [cheaper-inference/OmniRoute#23937](https://github.com/cheaper-inference/OmniRoute/pull/23937) | fix(sse): fail translate-mode streams on bare upstream error JSON (#23797) | 2026-12-23 | open |
 | [remotion-dev/remotion#14709](https://github.com/remotion-dev/remotion/pull/14709) | @remotion/renderer: Report Chromium's termination status and error code when a page crashes | 2026-12-23 | 2026-12-23 |
 | [cheaper-inference/OmniRoute#23847](https://github.com/cheaper-inference/OmniRoute/pull/23847) | fix(resilience): tell the cached-quota recheck time apart from the window reset | 2026-12-23 | 2026-12-23 |
@@ -58,7 +59,7 @@ _last synced · 2026-12-24_ · [← back to profile](README.md)
 | [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
 
-### November 2026 · 76 opened · 48 merged
+### November 2026 · 76 opened · 49 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -90,7 +91,7 @@ _last synced · 2026-12-24_ · [← back to profile](README.md)
 | [affaan-m/ECC#4039](https://github.com/affaan-m/ECC/pull/4039) | fix(hooks): create command logs owner-only and rotate them | 2026-11-19 | 2026-11-19 |
 | [davila7/claude-code-templates#1612](https://github.com/davila7/claude-code-templates/pull/1612) | fix(mods): jev-model-router hooks agent.spawn only when routeSubagentModel is on | 2026-11-18 | open |
 | [Significant-Gravitas/AutoGPT#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's library, not the admin's | 2026-11-17 | open |
-| [Significant-Gravitas/AutoGPT#16855](https://github.com/Significant-Gravitas/AutoGPT/pull/16855) | fix(backend): skip the workflow join when an expert's credentials are already seeded | 2026-11-17 | open |
+| [Significant-Gravitas/AutoGPT#16855](https://github.com/Significant-Gravitas/AutoGPT/pull/16855) | fix(backend): skip the workflow join when an expert's credentials are already seeded | 2026-11-17 | 2026-12-24 |
 | [gaurav0107/superhuman#38](https://github.com/gaurav0107/superhuman/pull/38) | docs(readme): complete install, verify, quick start, update, uninstall | 2026-11-16 | 2026-11-16 |
 | [gaurav0107/superhuman#37](https://github.com/gaurav0107/superhuman/pull/37) | docs(readme): add track record and stars/site badges | 2026-11-16 | 2026-11-16 |
 | [gaurav0107/superhuman#36](https://github.com/gaurav0107/superhuman/pull/36) | feat: outcome sweep, PR caps, lock TTL, and opt-in cron docs | 2026-11-16 | 2026-11-16 |
@@ -384,8 +385,8 @@ _last synced · 2026-12-24_ · [← back to profile](README.md)
 
 | PR | title | opened |
 |---|---|---|
+| [remotion-dev/remotion#14806](https://github.com/remotion-dev/remotion/pull/14806) | @remotion/codemods: Fix adding an effect to a <TransitionSeries.Sequence> | 2026-12-24 |
 | [apache/superset#48558](https://github.com/apache/superset/pull/48558) | fix(sqllab): apply the row limit to CTAS/CVAS when SQLLAB_CTAS_NO_LIMIT is off | 2026-12-24 |
-| [cheaper-inference/OmniRoute#23969](https://github.com/cheaper-inference/OmniRoute/pull/23969) | test(resilience): answer every pipelined command in the fake Redis (Node 26 nightly) | 2026-12-24 |
 | [cheaper-inference/OmniRoute#23937](https://github.com/cheaper-inference/OmniRoute/pull/23937) | fix(sse): fail translate-mode streams on bare upstream error JSON (#23797) | 2026-12-23 |
 | [ayghri/i-have-adhd#338](https://github.com/ayghri/i-have-adhd/pull/338) | fix(pi): turn ADHD mode off for punctuated or task-prefixed stop phrases | 2026-12-22 |
 | [cheaper-inference/OmniRoute#23180](https://github.com/cheaper-inference/OmniRoute/pull/23180) | feat(mcp): annotate core MCP tools so clients can tell read-only lookups apart | 2026-12-17 |
@@ -407,7 +408,6 @@ _last synced · 2026-12-24_ · [← back to profile](README.md)
 | [gaurav0107/superhuman#39](https://github.com/gaurav0107/superhuman/pull/39) | feat: honor no-AI contribution policies; lowercase PR footer brand | 2026-11-20 |
 | [davila7/claude-code-templates#1612](https://github.com/davila7/claude-code-templates/pull/1612) | fix(mods): jev-model-router hooks agent.spawn only when routeSubagentModel is on | 2026-11-18 |
 | [Significant-Gravitas/AutoGPT#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's library, not the admin's | 2026-11-17 |
-| [Significant-Gravitas/AutoGPT#16855](https://github.com/Significant-Gravitas/AutoGPT/pull/16855) | fix(backend): skip the workflow join when an expert's credentials are already seeded | 2026-11-17 |
 | [robotframework/robotframework#5856](https://github.com/robotframework/robotframework/pull/5856) | Add type argument to Convert To Number | 2026-11-11 |
 | [eosphoros-ai/DB-GPT#3376](https://github.com/eosphoros-ai/DB-GPT/pull/3376) | fix(agent): keep same-named resources in ResourcePack | 2026-11-11 |
 | [eosphoros-ai/DB-GPT#3375](https://github.com/eosphoros-ai/DB-GPT/pull/3375) | fix(sandbox): stop reparented children when local execution times out | 2026-11-11 |
