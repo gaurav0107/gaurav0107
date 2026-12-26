@@ -1,12 +1,12 @@
 # Pull requests
 
-_last synced · 2026-12-25_ · [← back to profile](README.md)
+_last synced · 2026-12-26_ · [← back to profile](README.md)
 
-**251** merged · **83** open
+**252** merged · **82** open
 
 ## By month opened
 
-### December 2026 · 48 opened · 36 merged
+### December 2026 · 48 opened · 37 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -32,7 +32,7 @@ _last synced · 2026-12-25_ · [← back to profile](README.md)
 | [cheaper-inference/OmniRoute#23289](https://github.com/cheaper-inference/OmniRoute/pull/23289) | fix(api): restore split PII surrogates when finish_reason arrives early | 2026-12-18 | 2026-12-18 |
 | [cheaper-inference/OmniRoute#23261](https://github.com/cheaper-inference/OmniRoute/pull/23261) | fix(executors): drop assistant reasoning_details for Meldport | 2026-12-18 | 2026-12-18 |
 | [cheaper-inference/OmniRoute#23243](https://github.com/cheaper-inference/OmniRoute/pull/23243) | fix(dashboard): keep Save Semantic Cache available when the toggle is off | 2026-12-18 | 2026-12-18 |
-| [cheaper-inference/OmniRoute#23180](https://github.com/cheaper-inference/OmniRoute/pull/23180) | feat(mcp): annotate core MCP tools so clients can tell read-only lookups apart | 2026-12-17 | open |
+| [cheaper-inference/OmniRoute#23180](https://github.com/cheaper-inference/OmniRoute/pull/23180) | feat(mcp): annotate core MCP tools so clients can tell read-only lookups apart | 2026-12-17 | 2026-12-26 |
 | [cheaper-inference/OmniRoute#23165](https://github.com/cheaper-inference/OmniRoute/pull/23165) | fix(resilience): log why Wait for Cooldown declines a wait and lift the 5 minute budget cap | 2026-12-17 | 2026-12-17 |
 | [cheaper-inference/OmniRoute#23151](https://github.com/cheaper-inference/OmniRoute/pull/23151) | fix(api): keep a connection test's verdict off a key saved mid-probe | 2026-12-17 | 2026-12-17 |
 | [cheaper-inference/OmniRoute#23144](https://github.com/cheaper-inference/OmniRoute/pull/23144) | fix(sse): handle non-text content and non-user roles in Ollama image translation | 2026-12-17 | 2026-12-17 |
@@ -389,7 +389,6 @@ _last synced · 2026-12-25_ · [← back to profile](README.md)
 | [apache/superset#48558](https://github.com/apache/superset/pull/48558) | fix(sqllab): apply the row limit to CTAS/CVAS when SQLLAB_CTAS_NO_LIMIT is off | 2026-12-24 |
 | [cheaper-inference/OmniRoute#23937](https://github.com/cheaper-inference/OmniRoute/pull/23937) | fix(sse): fail translate-mode streams on bare upstream error JSON (#23797) | 2026-12-23 |
 | [ayghri/i-have-adhd#338](https://github.com/ayghri/i-have-adhd/pull/338) | fix(pi): turn ADHD mode off for punctuated or task-prefixed stop phrases | 2026-12-22 |
-| [cheaper-inference/OmniRoute#23180](https://github.com/cheaper-inference/OmniRoute/pull/23180) | feat(mcp): annotate core MCP tools so clients can tell read-only lookups apart | 2026-12-17 |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 |
