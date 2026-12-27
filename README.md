@@ -48,20 +48,20 @@ hand-holding.
 ## Open-source contributions
 
 <!-- OSS:START -->
-_last synced · 2026-12-26_
+_last synced · 2026-12-27_
 
 ```
 ┌─ impact ──────────────────────────────────────────────────────────────┐
 │ 169 merged  ·  33 open  ·  3.3M⭐ reached
-│  ▃▃▁▄▄▁▃  ▃▃▁   ▁ ▁▆█▄▄▄▃▄▄▃    prs over last 30 days
+│ ▃▃▁▄▄▁▃  ▃▃▁   ▁ ▁▆█▄▄▄▃▄▄▃     prs over last 30 days
 └───────────────────────────────────────────────────────────────────────┘
 ```
 
 | repository | ⭐ | merged | open | latest title |
 |---|---:|---|---|---|
-| [obra/superpowers](https://github.com/obra/superpowers) | 343k | [#1987](https://github.com/obra/superpowers/pull/1987) | [#2504](https://github.com/obra/superpowers/pull/2504) | fix(codex): fall back to sha256sum when shasum is unavailable |
+| [obra/superpowers](https://github.com/obra/superpowers) | 344k | [#1987](https://github.com/obra/superpowers/pull/1987) | [#2504](https://github.com/obra/superpowers/pull/2504) | fix(codex): fall back to sha256sum when shasum is unavailable |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 329k | [#4097](https://github.com/affaan-m/ECC/pull/4097) [#4039](https://github.com/affaan-m/ECC/pull/4039) [#3849](https://github.com/affaan-m/ECC/pull/3849) [#3748](https://github.com/affaan-m/ECC/pull/3748) [#3669](https://github.com/affaan-m/ECC/pull/3669) [#3601](https://github.com/affaan-m/ECC/pull/3601) [#3562](https://github.com/affaan-m/ECC/pull/3562) [#3560](https://github.com/affaan-m/ECC/pull/3560) [#2606](https://github.com/affaan-m/ECC/pull/2606) [#2577](https://github.com/affaan-m/ECC/pull/2577) [#2491](https://github.com/affaan-m/ECC/pull/2491) [#2490](https://github.com/affaan-m/ECC/pull/2490) [#2488](https://github.com/affaan-m/ECC/pull/2488) [#2466](https://github.com/affaan-m/ECC/pull/2466) [#2429](https://github.com/affaan-m/ECC/pull/2429) [#2413](https://github.com/affaan-m/ECC/pull/2413) [#2401](https://github.com/affaan-m/ECC/pull/2401) [#2399](https://github.com/affaan-m/ECC/pull/2399) [#2386](https://github.com/affaan-m/ECC/pull/2386) [#2374](https://github.com/affaan-m/ECC/pull/2374) [#2373](https://github.com/affaan-m/ECC/pull/2373) [#2372](https://github.com/affaan-m/ECC/pull/2372) [#2369](https://github.com/affaan-m/ECC/pull/2369) [#2339](https://github.com/affaan-m/ECC/pull/2339) [#2177](https://github.com/affaan-m/ECC/pull/2177) [#2163](https://github.com/affaan-m/ECC/pull/2163) [#2161](https://github.com/affaan-m/ECC/pull/2161) [#2159](https://github.com/affaan-m/ECC/pull/2159) [#2134](https://github.com/affaan-m/ECC/pull/2134) [#2041](https://github.com/affaan-m/ECC/pull/2041) [#1701](https://github.com/affaan-m/ECC/pull/1701) [#1682](https://github.com/affaan-m/ECC/pull/1682) [#1669](https://github.com/affaan-m/ECC/pull/1669) [#1490](https://github.com/affaan-m/ECC/pull/1490) | — | fix(antigravity): match current file tool names and Path argument i... |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188k | [#16855](https://github.com/Significant-Gravitas/AutoGPT/pull/16855) | [#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's library, not the admin's |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188k | [#16855](https://github.com/Significant-Gravitas/AutoGPT/pull/16855) | [#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's data, not the admin's, ... |
 | [huggingface/transformers](https://github.com/huggingface/transformers) | 170k | [#45611](https://github.com/huggingface/transformers/pull/45611) | — | Raise clear error for problem_type="single_label_classification" wi... |
 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110k | [#25822](https://github.com/google-gemini/gemini-cli/pull/25822) | — | fix(cli): add missing response key to custom theme text schema |
 | [denoland/deno](https://github.com/denoland/deno) | 109k | [#36321](https://github.com/denoland/deno/pull/36321) | [#37012](https://github.com/denoland/deno/pull/37012) | fix: strip leading UTF-8 BOM from .env and .npmrc files |
@@ -74,7 +74,7 @@ _last synced · 2026-12-26_
 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 78k | [#2650](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2650) [#2368](https://github.com/ZhuLinsen/daily_stock_analysis/pull/2368) | — | fix(web): show built-in strategy names in English when UI language ... |
 | [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) | 78k | [#4563](https://github.com/tesseract-ocr/tesseract/pull/4563) | — | Fix crash when LSTM is missing in disabled-legacy build (#4448) |
 | [apache/superset](https://github.com/apache/superset) | 76k | [#48258](https://github.com/apache/superset/pull/48258) [#47694](https://github.com/apache/superset/pull/47694) [#47149](https://github.com/apache/superset/pull/47149) [#46872](https://github.com/apache/superset/pull/46872) [#46810](https://github.com/apache/superset/pull/46810) [#42489](https://github.com/apache/superset/pull/42489) [#42220](https://github.com/apache/superset/pull/42220) | — | test(mcp): give the stuck user lookup PNG test room to reply before... |
-| [mem0ai/mem0](https://github.com/mem0ai/mem0) | 70k | [#5202](https://github.com/mem0ai/mem0/pull/5202) | — | fix(vector_stores): pass namespace as top-level kwarg to UpstashVec... |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | 71k | [#5202](https://github.com/mem0ai/mem0/pull/5202) | — | fix(vector_stores): pass namespace as top-level kwarg to UpstashVec... |
 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 69k | [#3347](https://github.com/HKUDS/DeepTutor/pull/3347) [#3246](https://github.com/HKUDS/DeepTutor/pull/3246) [#3243](https://github.com/HKUDS/DeepTutor/pull/3243) [#3152](https://github.com/HKUDS/DeepTutor/pull/3152) [#2934](https://github.com/HKUDS/DeepTutor/pull/2934) [#2870](https://github.com/HKUDS/DeepTutor/pull/2870) [#2644](https://github.com/HKUDS/DeepTutor/pull/2644) | [#3394](https://github.com/HKUDS/DeepTutor/pull/3394) [#3365](https://github.com/HKUDS/DeepTutor/pull/3365) [#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(mastery): fold an oversized oldest exchange instead of retrying it |
 | [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | 68k | [#6500](https://github.com/2dust/v2rayNG/pull/6500) | — | fix(sub): show proxy chain members for v2rayN subscription imports |
 | [starship/starship](https://github.com/starship/starship) | 61k | [#7497](https://github.com/starship/starship/pull/7497) | [#7495](https://github.com/starship/starship/pull/7495) | docs(preset): add Void Linux symbol to catppuccin-powerline |

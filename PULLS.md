@@ -1,6 +1,6 @@
 # Pull requests
 
-_last synced · 2026-12-26_ · [← back to profile](README.md)
+_last synced · 2026-12-27_ · [← back to profile](README.md)
 
 **252** merged · **82** open
 
@@ -90,7 +90,7 @@ _last synced · 2026-12-26_ · [← back to profile](README.md)
 | [gaurav0107/superhuman#39](https://github.com/gaurav0107/superhuman/pull/39) | feat: honor no-AI contribution policies; lowercase PR footer brand | 2026-11-20 | open |
 | [affaan-m/ECC#4039](https://github.com/affaan-m/ECC/pull/4039) | fix(hooks): create command logs owner-only and rotate them | 2026-11-19 | 2026-11-19 |
 | [davila7/claude-code-templates#1612](https://github.com/davila7/claude-code-templates/pull/1612) | fix(mods): jev-model-router hooks agent.spawn only when routeSubagentModel is on | 2026-11-18 | open |
-| [Significant-Gravitas/AutoGPT#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's library, not the admin's | 2026-11-17 | open |
+| [Significant-Gravitas/AutoGPT#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's data, not the admin's, when sign-in is late | 2026-11-17 | open |
 | [Significant-Gravitas/AutoGPT#16855](https://github.com/Significant-Gravitas/AutoGPT/pull/16855) | fix(backend): skip the workflow join when an expert's credentials are already seeded | 2026-11-17 | 2026-12-24 |
 | [gaurav0107/superhuman#38](https://github.com/gaurav0107/superhuman/pull/38) | docs(readme): complete install, verify, quick start, update, uninstall | 2026-11-16 | 2026-11-16 |
 | [gaurav0107/superhuman#37](https://github.com/gaurav0107/superhuman/pull/37) | docs(readme): add track record and stars/site badges | 2026-11-16 | 2026-11-16 |
@@ -406,7 +406,7 @@ _last synced · 2026-12-26_ · [← back to profile](README.md)
 | [marktext/marktext#6108](https://github.com/marktext/marktext/pull/6108) | fix: #6101 center unaligned table headers in the editor | 2026-11-21 |
 | [gaurav0107/superhuman#39](https://github.com/gaurav0107/superhuman/pull/39) | feat: honor no-AI contribution policies; lowercase PR footer brand | 2026-11-20 |
 | [davila7/claude-code-templates#1612](https://github.com/davila7/claude-code-templates/pull/1612) | fix(mods): jev-model-router hooks agent.spawn only when routeSubagentModel is on | 2026-11-18 |
-| [Significant-Gravitas/AutoGPT#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's library, not the admin's | 2026-11-17 |
+| [Significant-Gravitas/AutoGPT#16862](https://github.com/Significant-Gravitas/AutoGPT/pull/16862) | fix(frontend): show the impersonated user's data, not the admin's, when sign-in is late | 2026-11-17 |
 | [robotframework/robotframework#5856](https://github.com/robotframework/robotframework/pull/5856) | Add type argument to Convert To Number | 2026-11-11 |
 | [eosphoros-ai/DB-GPT#3376](https://github.com/eosphoros-ai/DB-GPT/pull/3376) | fix(agent): keep same-named resources in ResourcePack | 2026-11-11 |
 | [eosphoros-ai/DB-GPT#3375](https://github.com/eosphoros-ai/DB-GPT/pull/3375) | fix(sandbox): stop reparented children when local execution times out | 2026-11-11 |
