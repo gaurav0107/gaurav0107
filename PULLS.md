@@ -1,8 +1,8 @@
 # Pull requests
 
-_last synced · 2026-12-27_ · [← back to profile](README.md)
+_last synced · 2026-12-28_ · [← back to profile](README.md)
 
-**252** merged · **82** open
+**252** merged · **81** open
 
 ## By month opened
 
@@ -59,7 +59,7 @@ _last synced · 2026-12-27_ · [← back to profile](README.md)
 | [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
 
-### November 2026 · 76 opened · 49 merged
+### November 2026 · 75 opened · 49 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -71,7 +71,6 @@ _last synced · 2026-12-27_ · [← back to profile](README.md)
 | [rtk-ai/rtk#5331](https://github.com/rtk-ai/rtk/pull/5331) | fix(git): print git show's bytes for a ref, tag or tree that is not a commit | 2026-11-28 | open |
 | [anomalyco/opencode#66913](https://github.com/anomalyco/opencode/pull/66913) | fix(core): bound the wait for a background compaction summary | 2026-11-28 | open |
 | [anomalyco/opencode#66903](https://github.com/anomalyco/opencode/pull/66903) | fix(desktop): mirror expired cookie deletions to the partner store | 2026-11-28 | open |
-| [anomalyco/opencode#66810](https://github.com/anomalyco/opencode/pull/66810) | fix(app): polyfill URL.parse for Safari before 18 | 2026-11-27 | open |
 | [gaurav0107/superhuman-oss-website#5](https://github.com/gaurav0107/superhuman-oss-website/pull/5) | revert(seo): drop the inner pages, keywords on the home page | 2026-11-25 | 2026-11-25 |
 | [gaurav0107/superhuman-oss-website#4](https://github.com/gaurav0107/superhuman-oss-website/pull/4) | feat(seo): agents, skills, software-factory and guide pages | 2026-11-25 | 2026-11-25 |
 | [gaurav0107/superhuman#40](https://github.com/gaurav0107/superhuman/pull/40) | docs(readme): showcase layout, and claims that match the plugin | 2026-11-25 | 2026-11-25 |
@@ -401,7 +400,6 @@ _last synced · 2026-12-27_ · [← back to profile](README.md)
 | [rtk-ai/rtk#5331](https://github.com/rtk-ai/rtk/pull/5331) | fix(git): print git show's bytes for a ref, tag or tree that is not a commit | 2026-11-28 |
 | [anomalyco/opencode#66913](https://github.com/anomalyco/opencode/pull/66913) | fix(core): bound the wait for a background compaction summary | 2026-11-28 |
 | [anomalyco/opencode#66903](https://github.com/anomalyco/opencode/pull/66903) | fix(desktop): mirror expired cookie deletions to the partner store | 2026-11-28 |
-| [anomalyco/opencode#66810](https://github.com/anomalyco/opencode/pull/66810) | fix(app): polyfill URL.parse for Safari before 18 | 2026-11-27 |
 | [ionic-team/ionic-framework#31814](https://github.com/ionic-team/ionic-framework/pull/31814) | fix(angular): set tabs outlet before emitting ionTabsWillChange | 2026-11-24 |
 | [marktext/marktext#6108](https://github.com/marktext/marktext/pull/6108) | fix: #6101 center unaligned table headers in the editor | 2026-11-21 |
 | [gaurav0107/superhuman#39](https://github.com/gaurav0107/superhuman/pull/39) | feat: honor no-AI contribution policies; lowercase PR footer brand | 2026-11-20 |
