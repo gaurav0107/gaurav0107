@@ -1,12 +1,12 @@
 # Pull requests
 
-_last synced · 2026-12-30_ · [← back to profile](README.md)
+_last synced · 2026-12-31_ · [← back to profile](README.md)
 
-**255** merged · **76** open
+**256** merged · **74** open
 
 ## By month opened
 
-### December 2026 · 48 opened · 39 merged
+### December 2026 · 48 opened · 40 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -41,7 +41,7 @@ _last synced · 2026-12-30_ · [← back to profile](README.md)
 | [cheaper-inference/OmniRoute#23073](https://github.com/cheaper-inference/OmniRoute/pull/23073) | fix(sse): strip obfuscation joiners from native Claude tool arguments | 2026-12-16 | 2026-12-16 |
 | [cheaper-inference/OmniRoute#23028](https://github.com/cheaper-inference/OmniRoute/pull/23028) | fix(resilience): opt-in one-sided p2c latency floor for untried connections | 2026-12-16 | 2026-12-16 |
 | [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 | 2026-12-22 |
-| [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 | open |
+| [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 | 2026-12-30 |
 | [remotion-dev/remotion#14023](https://github.com/remotion-dev/remotion/pull/14023) | @remotion/media: Remove single-use getEstimatedDurationOfFrame() from the keyframe bank | 2026-12-13 | 2026-12-14 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 | open |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 | draft |
@@ -59,7 +59,7 @@ _last synced · 2026-12-30_ · [← back to profile](README.md)
 | [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
 
-### November 2026 · 73 opened · 50 merged
+### November 2026 · 72 opened · 50 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -125,7 +125,6 @@ _last synced · 2026-12-30_ · [← back to profile](README.md)
 | [pingcap/tidb#72725](https://github.com/pingcap/tidb/pull/72725) | expression: report ESCAPE evaluation errors in vectorized ILIKE | 2026-11-05 | open |
 | [eosphoros-ai/DB-GPT#3357](https://github.com/eosphoros-ai/DB-GPT/pull/3357) | fix(sandbox): confine get_file to the session working directory | 2026-11-05 | 2026-11-08 |
 | [cheaper-inference/OmniRoute#19039](https://github.com/cheaper-inference/OmniRoute/pull/19039) | fix(api): honor hidden and denylisted effort variants in /v1/models | 2026-11-04 | 2026-11-07 |
-| [expo/expo#52962](https://github.com/expo/expo/pull/52962) | [expo] Resolve expo-constants through expo in the SwiftPM app config phase | 2026-11-04 | open |
 | [cheaper-inference/OmniRoute#18949](https://github.com/cheaper-inference/OmniRoute/pull/18949) | fix(test): run the #15172 Codex usage throttle test on a virtual clock | 2026-11-04 | 2026-11-10 |
 | [cheaper-inference/OmniRoute#18847](https://github.com/cheaper-inference/OmniRoute/pull/18847) | fix(api): report an unknown provider quota as null, not 100% remaining | 2026-11-03 | 2026-11-08 |
 | [cheaper-inference/OmniRoute#18823](https://github.com/cheaper-inference/OmniRoute/pull/18823) | fix(providers): pass through a client tool named tool_call on kiro | 2026-11-03 | 2026-11-04 |
@@ -385,7 +384,6 @@ _last synced · 2026-12-30_ · [← back to profile](README.md)
 | [remotion-dev/remotion#14806](https://github.com/remotion-dev/remotion/pull/14806) | @remotion/codemods: Fix adding an effect to a <TransitionSeries.Sequence> | 2026-12-24 |
 | [apache/superset#48558](https://github.com/apache/superset/pull/48558) | fix(sqllab): apply the row limit to CTAS/CVAS when SQLLAB_CTAS_NO_LIMIT is off | 2026-12-24 |
 | [ayghri/i-have-adhd#338](https://github.com/ayghri/i-have-adhd/pull/338) | fix(pi): turn ADHD mode off for punctuated or task-prefixed stop phrases | 2026-12-22 |
-| [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 |
 | [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 |
 | [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 |
@@ -412,7 +410,6 @@ _last synced · 2026-12-30_ · [← back to profile](README.md)
 | [eosphoros-ai/DB-GPT#3362](https://github.com/eosphoros-ai/DB-GPT/pull/3362) | fix(app): keep hidden internal datasources out of agent and editor access | 2026-11-05 |
 | [pingcap/tidb#72756](https://github.com/pingcap/tidb/pull/72756) | planner: fix slow_query time predicates on the Unix epoch being ignored | 2026-11-05 |
 | [pingcap/tidb#72725](https://github.com/pingcap/tidb/pull/72725) | expression: report ESCAPE evaluation errors in vectorized ILIKE | 2026-11-05 |
-| [expo/expo#52962](https://github.com/expo/expo/pull/52962) | [expo] Resolve expo-constants through expo in the SwiftPM app config phase | 2026-11-04 |
 | [robotframework/robotframework#5841](https://github.com/robotframework/robotframework/pull/5841) | Libdoc: Preserve Markdown docs in spec files by default | 2026-11-02 |
 | [agno-agi/agno#11413](https://github.com/agno-agi/agno/pull/11413) | fix: keep session summary, compression and compaction settings across to_dict/from_dict | 2026-10-31 |
 | [go-gitea/gitea#40139](https://github.com/go-gitea/gitea/pull/40139) | fix(packages): cleanup rule keep count is used up by untagged container manifests | 2026-10-31 |
