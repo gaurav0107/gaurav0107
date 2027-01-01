@@ -1,8 +1,8 @@
 # Pull requests
 
-_last synced · 2026-12-31_ · [← back to profile](README.md)
+_last synced · 2027-01-01_ · [← back to profile](README.md)
 
-**256** merged · **74** open
+**256** merged · **73** open
 
 ## By month opened
 
@@ -325,7 +325,7 @@ _last synced · 2026-12-31_ · [← back to profile](README.md)
 | [freshframework/fresh#3832](https://github.com/freshframework/fresh/pull/3832) | docs: add JSDoc to @fresh/plugin-tailwind public symbols | 2026-06-05 | open |
 | [affaan-m/ECC#2134](https://github.com/affaan-m/ECC/pull/2134) | fix(continuous-learning-v2): accept claude-vscode as valid entrypoint | 2026-06-03 | 2026-06-07 |
 
-### May 2026 · 30 opened · 23 merged
+### May 2026 · 29 opened · 23 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -358,7 +358,6 @@ _last synced · 2026-12-31_ · [← back to profile](README.md)
 | [gaurav0107/superhuman#5](https://github.com/gaurav0107/superhuman/pull/5) | v0.2.4: fix dashboard for macOS bash 3.2 + surface reputation state | 2026-05-01 | 2026-05-01 |
 | [gaurav0107/superhuman#4](https://github.com/gaurav0107/superhuman/pull/4) | v0.2.3: reputation gate + storage migration to ~/.superhuman | 2026-05-01 | 2026-05-01 |
 | [gaurav0107/superhuman#3](https://github.com/gaurav0107/superhuman/pull/3) | v0.2.2: hard-code single-author rule, forbid Claude co-author trailers | 2026-05-01 | 2026-05-01 |
-| [NousResearch/hermes-agent#18552](https://github.com/NousResearch/hermes-agent/pull/18552) | fix(weixin): steer agent to images or list format for wide tables (#16951) | 2026-05-01 | open |
 
 ### April 2026 · 11 opened · 10 merged
 
@@ -453,6 +452,5 @@ _last synced · 2026-12-31_ · [← back to profile](README.md)
 | [starship/starship#7495](https://github.com/starship/starship/pull/7495) | fix(format): include parse error details when format string fails to parse | 2026-05-22 |
 | [ExpediaGroup/graphql-kotlin#2173](https://github.com/ExpediaGroup/graphql-kotlin/pull/2173) | feat: allow priority override when multiple SchemaGeneratorHooksProviders are registered | 2026-05-14 |
 | [FlowiseAI/Flowise#6355](https://github.com/FlowiseAI/Flowise/pull/6355) | feat: add Cohere Aya multilingual models to ChatCohere | 2026-05-06 |
-| [NousResearch/hermes-agent#18552](https://github.com/NousResearch/hermes-agent/pull/18552) | fix(weixin): steer agent to images or list format for wide tables (#16951) | 2026-05-01 |
 | [langchain-ai/langchain-google#1708](https://github.com/langchain-ai/langchain-google/pull/1708) | fix(genai): wrap batch texts in Content objects for correct embedding count | 2026-04-18 |
 
