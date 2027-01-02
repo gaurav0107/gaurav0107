@@ -1,12 +1,12 @@
 # Pull requests
 
-_last synced · 2027-01-01_ · [← back to profile](README.md)
+_last synced · 2027-01-02_ · [← back to profile](README.md)
 
-**256** merged · **73** open
+**259** merged · **70** open
 
 ## By month opened
 
-### December 2026 · 48 opened · 40 merged
+### December 2026 · 48 opened · 42 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
@@ -43,9 +43,9 @@ _last synced · 2027-01-01_ · [← back to profile](README.md)
 | [apache/superset#47694](https://github.com/apache/superset/pull/47694) | refactor(widgets): share props validation between create and update commands | 2026-12-16 | 2026-12-22 |
 | [ClickHouse/ClickHouse#142338](https://github.com/ClickHouse/ClickHouse/pull/142338) | Do not count a repeated executable UDF parameter as a new one | 2026-12-15 | 2026-12-30 |
 | [remotion-dev/remotion#14023](https://github.com/remotion-dev/remotion/pull/14023) | @remotion/media: Remove single-use getEstimatedDurationOfFrame() from the keyframe bank | 2026-12-13 | 2026-12-14 |
-| [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 | open |
+| [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 | 2027-01-01 |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 | draft |
-| [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 | open |
+| [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 | 2027-01-01 |
 | [apache/superset#47149](https://github.com/apache/superset/pull/47149) | fix(deck.gl): keep the base map in image and PDF exports | 2026-12-08 | 2026-12-19 |
 | [HKUDS/DeepTutor#3347](https://github.com/HKUDS/DeepTutor/pull/3347) | fix(mastery): comment on a graded answer before posing the next question | 2026-12-07 | 2026-12-08 |
 | [cheaper-inference/OmniRoute#22388](https://github.com/cheaper-inference/OmniRoute/pull/22388) | fix(auth): keep a model cooldown that ends during selection retryable | 2026-12-07 | 2026-12-16 |
@@ -59,12 +59,12 @@ _last synced · 2027-01-01_ · [← back to profile](README.md)
 | [HKUDS/DeepTutor#3152](https://github.com/HKUDS/DeepTutor/pull/3152) | fix(reading): flag oversized files before uploading reading materials | 2026-12-01 | 2026-12-01 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 | open |
 
-### November 2026 · 72 opened · 50 merged
+### November 2026 · 72 opened · 51 merged
 
 | PR | title | opened | merged |
 |---|---|---|---|
 | [flutter/flutter#197593](https://github.com/flutter/flutter/pull/197593) | [flutter_tools] Don't crash the debug adapter on malformed UTF-8 in stdout | 2026-11-30 | draft |
-| [ClickHouse/ClickHouse#135558](https://github.com/ClickHouse/ClickHouse/pull/135558) | Fix IN subqueries of a Merge row policy in a read shipped as a serialized query plan | 2026-11-30 | open |
+| [ClickHouse/ClickHouse#135558](https://github.com/ClickHouse/ClickHouse/pull/135558) | Fix IN subqueries of a Merge row policy in a read shipped as a serialized query plan | 2026-11-30 | 2027-01-01 |
 | [ClickHouse/ClickHouse#135508](https://github.com/ClickHouse/ClickHouse/pull/135508) | Accept wide integer offset and length in arraySlice on QBit | 2026-11-29 | 2026-11-30 |
 | [ClickHouse/ClickHouse#135499](https://github.com/ClickHouse/ClickHouse/pull/135499) | Reject SYSTEM queries with an incomplete FROM clause | 2026-11-29 | 2026-12-01 |
 | [cheaper-inference/OmniRoute#21525](https://github.com/cheaper-inference/OmniRoute/pull/21525) | fix(resilience): say the queue-budget 503 is local and how to clear it | 2026-11-28 | 2026-12-16 |
@@ -383,13 +383,10 @@ _last synced · 2027-01-01_ · [← back to profile](README.md)
 | [remotion-dev/remotion#14806](https://github.com/remotion-dev/remotion/pull/14806) | @remotion/codemods: Fix adding an effect to a <TransitionSeries.Sequence> | 2026-12-24 |
 | [apache/superset#48558](https://github.com/apache/superset/pull/48558) | fix(sqllab): apply the row limit to CTAS/CVAS when SQLLAB_CTAS_NO_LIMIT is off | 2026-12-24 |
 | [ayghri/i-have-adhd#338](https://github.com/ayghri/i-have-adhd/pull/338) | fix(pi): turn ADHD mode off for punctuated or task-prefixed stop phrases | 2026-12-22 |
-| [HKUDS/DeepTutor#3394](https://github.com/HKUDS/DeepTutor/pull/3394) | fix(mastery): fold an oversized oldest exchange instead of retrying it | 2026-12-09 |
 | [dbeaver/dbeaver#43384](https://github.com/dbeaver/dbeaver/pull/43384) | dbeaver/dbeaver#41855 Do not truncate long numeric values in the value editor | 2026-12-08 |
-| [HKUDS/DeepTutor#3365](https://github.com/HKUDS/DeepTutor/pull/3365) | fix(session): keep a failed condensation from stalling long sessions | 2026-12-08 |
 | [HKUDS/DeepTutor#3190](https://github.com/HKUDS/DeepTutor/pull/3190) | fix(rag): keep PageIndex page images out of tool-message text | 2026-12-02 |
 | [headroomlabs-ai/headroom#5106](https://github.com/headroomlabs-ai/headroom/pull/5106) | fix(kompress): wait for a busy execution slot once per request | 2026-12-01 |
 | [flutter/flutter#197593](https://github.com/flutter/flutter/pull/197593) | [flutter_tools] Don't crash the debug adapter on malformed UTF-8 in stdout | 2026-11-30 |
-| [ClickHouse/ClickHouse#135558](https://github.com/ClickHouse/ClickHouse/pull/135558) | Fix IN subqueries of a Merge row policy in a read shipped as a serialized query plan | 2026-11-30 |
 | [rtk-ai/rtk#5331](https://github.com/rtk-ai/rtk/pull/5331) | fix(git): print git show's bytes for a ref, tag or tree that is not a commit | 2026-11-28 |
 | [ionic-team/ionic-framework#31814](https://github.com/ionic-team/ionic-framework/pull/31814) | fix(angular): set tabs outlet before emitting ionTabsWillChange | 2026-11-24 |
 | [marktext/marktext#6108](https://github.com/marktext/marktext/pull/6108) | fix: #6101 center unaligned table headers in the editor | 2026-11-21 |
